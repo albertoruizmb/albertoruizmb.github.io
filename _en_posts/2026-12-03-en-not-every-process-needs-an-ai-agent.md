@@ -12,6 +12,8 @@ image_alt: "Three blocks depicting a workflow, an AI agent and automation mechan
 published: true
 ---
 
+Reading time: 8 min
+
 When considering how to automate a business process with artificial intelligence, the conversation often turns to the design of an agent: what tools it needs, which systems it must integrate with and how it will coordinate with other agents. Before getting into those questions, it is worth asking whether we actually need an agent.
 
 Consider the handling of customer complaints. A language model can interpret a customer's account of what happened, identify the product in question and extract the information needed to process the complaint. So far, we have a good use case for AI. But if the conditions for authorising a refund are already set out in the company's commercial policies, what do we gain by letting the model decide how to apply them?
