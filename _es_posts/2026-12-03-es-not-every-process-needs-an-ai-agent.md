@@ -20,7 +20,7 @@ Estaríamos introduciendo incertidumbre en una decisión para la que ya disponem
 
 ## ¿Dónde reside la lógica de decisión?
 
-El término agente se utiliza para describir sistemas bastante diferentes. Anthropic establece una distinción útil en [Building effective agents](https://www.anthropic.com/research/building-effective-agents): en un workflow, la coordinación del modelo y sus herramientas está definida por el software; en un agente, el modelo tiene capacidad para dirigir su propia ejecución.
+El término agente se utiliza para describir sistemas bastante diferentes. En su artículo [Building effective agents](https://www.anthropic.com/research/building-effective-agents), publicado en diciembre de 2024, Anthropic estableció una distinción arquitectónica útil: en un workflow, la coordinación del modelo y sus herramientas está definida por el software; en un agente, el modelo tiene capacidad para dirigir su propia ejecución.
 
 La distinción no siempre es tan evidente. Un workflow puede contener bucles, ramas condicionales y actividades en paralelo, e incluso invocar agentes para resolver determinadas tareas. También puede tomar una ruta u otra en función del resultado de una clasificación realizada por un LLM. En ese caso, el software sigue controlando el proceso aunque el resultado de la clasificación sea probabilístico.
 
@@ -102,6 +102,8 @@ Si una ejecución se interrumpe, hay que poder determinar qué operaciones se ha
 
 Para investigar un fallo necesitaremos el registro de las llamadas realizadas, sus resultados y las autorizaciones obtenidas. Una explicación posterior del modelo puede ayudar a interpretarlos, pero no acredita por sí misma lo sucedido.
 
+Un ejemplo de cómo abordar parte de estos problemas se encuentra en [la arquitectura de Claude Managed Agents](https://www.anthropic.com/research/managed-agents), descrita por Anthropic en abril de 2026. La separación entre el componente que coordina al modelo y sus herramientas, el entorno de ejecución y el registro persistente de eventos facilita la recuperación independiente de componentes y permite mantener las credenciales fuera del entorno donde se ejecuta el código generado por el modelo.
+
 Cuando intervienen varios agentes hay que considerar también su coordinación. Los patrones de orquestación recogidos en el [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) muestran distintas formas de abordar su coordinación. Separar responsabilidades entre agentes puede aportar ventajas, pero introduce nuevas interacciones y modos de fallo.
 
 Cuando una actuación requiere autorización humana, la persona responsable necesita información suficiente para evaluar sus consecuencias y la posibilidad de rechazarla.
@@ -112,5 +114,6 @@ Los agentes de IA permiten abordar actividades cuya automatización mediante pro
 
 ## Referencias
 
-- Anthropic. [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+- Anthropic. [Building effective agents](https://www.anthropic.com/research/building-effective-agents) (2024-12-19).
+- Anthropic. [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents) (2026-04-08).
 - Microsoft Azure Architecture Center. [AI Agent Orchestration Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns).

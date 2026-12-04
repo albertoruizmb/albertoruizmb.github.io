@@ -20,7 +20,7 @@ We would be introducing uncertainty into a decision for which we already have ru
 
 ## Where does the decision logic reside?
 
-The term agent is used to describe quite different systems. Anthropic draws a useful distinction in [Building effective agents](https://www.anthropic.com/research/building-effective-agents): in a workflow, the software defines how the model and its tools are coordinated; in an agent, the model can direct its own execution.
+The term agent is used to describe quite different systems. In [Building effective agents](https://www.anthropic.com/research/building-effective-agents), published in December 2024, Anthropic drew a useful architectural distinction: in a workflow, the software defines how the model and its tools are coordinated; in an agent, the model can direct its own execution.
 
 The distinction is not always obvious. A workflow can contain loops, conditional branches and parallel activities, and can even invoke agents to perform particular tasks. It can also follow different paths depending on the outcome of an LLM-based classification. In that case, the software retains control of the process even though the classification result is probabilistic.
 
@@ -102,6 +102,8 @@ If a run is interrupted, we need to establish which operations have been complet
 
 Investigating a failure requires a record of the calls made, their results and the authorisations obtained. A subsequent explanation from the model may help us interpret those records, but it does not establish what happened on its own.
 
+An example of how some of these concerns can be addressed is [the architecture of Claude Managed Agents](https://www.anthropic.com/research/managed-agents), described by Anthropic in April 2026. Separating the component that coordinates the model and its tools, the execution environment and the persistent event log facilitates independent component recovery and allows credentials to be kept outside the environment in which model-generated code runs.
+
 When several agents are involved, their coordination also needs to be considered. The orchestration patterns described in the [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) illustrate different ways of approaching this problem. Separating responsibilities between agents can have advantages, but introduces new interactions and failure modes.
 
 When an action requires human authorisation, the person responsible needs sufficient information to assess its consequences and the ability to reject it.
@@ -112,5 +114,6 @@ AI agents make it possible to address activities that were difficult or costly t
 
 ## References
 
-- Anthropic. [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+- Anthropic. [Building effective agents](https://www.anthropic.com/research/building-effective-agents) (2024-12-19).
+- Anthropic. [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents) (2026-04-08).
 - Microsoft Azure Architecture Center. [AI Agent Orchestration Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns).
