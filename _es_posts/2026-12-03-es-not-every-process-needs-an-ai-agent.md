@@ -12,6 +12,8 @@ image_alt: "Tres bloques con símbolos de un workflow, un agente de IA y mecanis
 published: true
 ---
 
+Tiempo de lectura: 8 min
+
 Cuando se plantea automatizar un proceso empresarial con inteligencia artificial, es habitual que la conversación derive hacia el diseño de un agente: qué herramientas necesita, con qué sistemas debe integrarse o cómo se va a coordinar con otros agentes. Antes de entrar en esas cuestiones merece la pena preguntarse si realmente necesitamos un agente.
 
 Pensemos en la gestión de reclamaciones de clientes. Un modelo de lenguaje puede interpretar el relato de un cliente, identificar el producto al que se refiere y extraer los datos necesarios para tramitar su reclamación. Hasta aquí tenemos un buen caso de uso de IA. Ahora bien, si las condiciones para autorizar una devolución están recogidas en las políticas comerciales de la empresa, ¿qué ganamos dejando que el modelo decida cómo aplicarlas?
