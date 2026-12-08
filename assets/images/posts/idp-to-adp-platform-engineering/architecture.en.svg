@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="490" viewBox="0 0 720 490" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual ADP architecture</title>
+<desc id="desc">Three layers: agent infrastructure, execution paths and IDP capabilities, with cross-cutting governance.</desc>
+<rect width="720" height="490" rx="12" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" fill="#172334">
+<rect x="30" y="16" width="660" height="115" rx="9" stroke="#64748b" stroke-width="2" fill="#f1f5f9"/>
+<text x="360" y="44" font-size="21" font-weight="600">Agent infrastructure layer</text>
+<text x="360" y="75" font-size="19">Agents · Harness · Context</text><text x="360" y="105" font-size="19">Execution environments</text>
+<path d="M360 131 V151 m-7 -8 7 8 7 -8" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="30" y="153" width="660" height="119" rx="9" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="360" y="182" font-size="21" font-weight="600">Path specification layer</text>
+<rect x="47" y="198" width="208" height="52" rx="6" fill="#ffffff" stroke="#0f766e"/><text x="151" y="231" font-size="19">Conventional</text><rect x="256" y="198" width="208" height="52" rx="6" fill="#ffffff" stroke="#0f766e"/><text x="360" y="231" font-size="19">Agentic</text><rect x="465" y="198" width="208" height="52" rx="6" fill="#ffffff" stroke="#0f766e"/><text x="569" y="231" font-size="19">Hybrid</text>
+<path d="M360 272 V292 m-7 -8 7 8 7 -8" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="30" y="294" width="660" height="109" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="360" y="324" font-size="21" font-weight="600">Tooling layer — IDP</text><text x="360" y="355" font-size="19">Catalogue · Repositories · CI/CD</text><text x="360" y="382" font-size="19">Infrastructure · Observability</text>
+<rect x="30" y="419" width="660" height="57" rx="7" stroke="#64748b" stroke-dasharray="6 4" fill="#f8fafc"/>
+<text x="360" y="441" font-size="18" font-weight="600">Cross-cutting governance</text><text x="360" y="464" font-size="17">Identity · Policies · Verification</text></g></svg>
