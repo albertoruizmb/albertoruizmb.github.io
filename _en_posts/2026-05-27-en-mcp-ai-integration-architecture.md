@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [mcp, ai-integration, ai-agents, interoperability, security]
 author: "Alberto Ruiz"
 excerpt: "The role of Model Context Protocol in integrating AI applications with enterprise systems and the architectural responsibilities that remain outside the protocol."
+image: /assets/images/posts/mcp-ai-integration-architecture/header.webp
+image_alt: "Illustration of MCP as an integration mechanism connecting AI applications with enterprise systems."
 published: true
 ---
 

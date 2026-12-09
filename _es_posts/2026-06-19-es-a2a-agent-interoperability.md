@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [a2a, ai-agents, interoperability, distributed-systems, ai-architecture]
 author: "Alberto Ruiz"
 excerpt: "La delegación de tareas entre agentes heterogéneos, su relación con MCP y las decisiones necesarias para construir sistemas de colaboración fiables."
+image: /assets/images/posts/a2a-agent-interoperability/header.webp
+image_alt: "Agentes de inteligencia artificial especializados que intercambian tareas, información y resultados mediante A2A."
 published: true
 ---
 
