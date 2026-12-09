@@ -6,6 +6,7 @@ slug: welcome
 categories: [blog]
 tags: [architecture, cloud, ai]
 author: "Alberto Ruiz"
+excerpt: "A place to share experience, ideas and insights on architecture, cloud, artificial intelligence and software engineering."
 published: true
 ---
 
