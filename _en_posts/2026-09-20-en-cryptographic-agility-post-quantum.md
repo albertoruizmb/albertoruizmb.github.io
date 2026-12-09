@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [crypto-agility, post-quantum-cryptography, security, architecture]
 author: "Alberto Ruiz"
 excerpt: "The ability to replace cryptographic mechanisms without compromising security or operational continuity."
+image: /assets/images/posts/cryptographic-agility-post-quantum/header.webp
+image_alt: "Security and governance architecture illustrating the gradual transition from traditional cryptographic mechanisms to capabilities prepared for the post-quantum era."
 published: true
 ---
 

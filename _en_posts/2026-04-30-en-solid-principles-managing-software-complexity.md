@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [solid, software-design, software-engineering, complexity]
 author: "Alberto Ruiz"
 excerpt: "An engineering perspective on SOLID, software evolution and the cost of abstractions."
+image: /assets/images/posts/solid-principles-managing-software-complexity/header.webp
+image_alt: "Wooden blocks representing the five SOLID principles of software design."
 published: true
 ---
 
