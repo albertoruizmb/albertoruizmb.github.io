@@ -7,6 +7,8 @@ categories: [architecture, engineering, ai]
 tags: [platform-engineering, internal-developer-platforms, agentic-development-platforms, ai-agents]
 author: "Alberto Ruiz"
 excerpt: "Cómo evolucionar las plataformas internas de desarrollo para ejecutar, coordinar y verificar el trabajo de ingeniería delegado en agentes de IA."
+image: /assets/images/posts/idp-to-adp-platform-engineering/header.webp
+image_alt: "Plataforma de ingeniería compartida por desarrolladores y agentes de IA, con servicios comunes de infraestructura, automatización y seguridad."
 published: true
 ---
 
