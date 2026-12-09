@@ -4,7 +4,7 @@ title: "Spec Kit: a practical way to apply Specification-Driven Development"
 date: 2026-06-01
 slug: spec-kit-practical-application-specification-driven-development
 image: /assets/images/posts/spec-kit-practical-application-specification-driven-development/header.webp
-image_alt: "Spec Kit and Specification-Driven Development"
+image_alt: "Illustration of Spec Kit: a person oversees AI agents that turn specifications, plans and tasks into code and cloud services."
 categories: [ai, architecture, engineering]
 tags: [sdd, spec-driven-development, ai, agents, software-engineering, architecture, spec-kit, github-copilot, azure-devops, microsoft]
 author: "Alberto Ruiz"
