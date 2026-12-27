@@ -16,81 +16,69 @@ Reading time: 5 min
 
 In my article on [Platform Engineering and Internal Developer Platforms](/en/blog/2026/10/04/platform-engineering-internal-developer-platforms/), I looked at how shared capabilities can help engineering teams develop and operate their applications.
 
-An AI agent entrusted with a development task can consult the application catalogue, prepare a working environment, modify code and run tests. Many of the capabilities it needs are already available on these platforms.
+As we begin to delegate engineering activities to AI agents, I think it is worth considering how we can build on the capabilities of these platforms and how far we need to evolve them.
 
-Among the proposals presented at PlatformCon 2026, the concept of an *Agentic Development Platform* (ADP) caught my attention because it considers how these platforms can be adapted to the work of agents.
+Consider an organisation that needs to update a vulnerable dependency across several applications. If its teams use common dependency management and continuous integration mechanisms, we can probably automate much of the work involved in applying the update and checking that the affected applications still work.
 
-## Agents as platform consumers
+Some of those applications, however, may rely on functionality that has changed in the new version of the library. In these cases, a developer would need to investigate the incompatibilities and consider how to adapt the application code.
 
-Internal Developer Platforms (IDPs) have long provided capabilities to both people and other systems. Continuous integration pipelines, for instance, can request infrastructure resources and publish artifacts without human intervention.
+This is the part of the work that we might now consider delegating to an AI agent.
 
-With an agent, we can also delegate decisions about which operations to perform based on the information it obtains during its work.
+## Incorporating agents into engineering workflows
 
-Consider a developer preparing an environment to test an application. They probably know which services they need, which data they can use and which dependencies to take into account. Some of that knowledge comes from experience and collaboration with other team members.
+To resolve an incompatibility, the agent would need to access the application's repository, prepare a development environment and run the checks needed to assess its changes as it works.
 
-When we delegate the same work to an agent, we may discover that some of this knowledge is missing from the application catalogue and technical documentation. A provisioning operation should enable the agent to understand the available configurations, their constraints and the status of the requested resources without having to understand the implementation details.
+Many of these operations could be performed using services provided by the existing IDP. When designing those services, however, we may have assumed that developers already possessed certain knowledge about the application and its runtime environment.
 
-Many of these needs can be addressed by improving the existing IDP, regardless of the agentic tools we use.
+A developer might know, for instance, which services are needed to run integration tests, what data can be used or which configuration settings must be preserved. Some of that knowledge may be absent from the technical documentation or inaccessible through the platform.
 
-## ADP architecture
+Introducing agents gives us an opportunity to identify these gaps and improve the capabilities we provide to developers as well as agents.
 
-The [Architecting Agentic Development Platforms](https://2026.platformcon.com/sessions/architecting-agentic-development-platforms) session, held in June 2026, presented a reference architecture organised into three layers:
+It is also worth considering how to make these capabilities accessible from different agentic development tools. In July 2026, an [article published by CNCF](https://www.cncf.io/blog/2026/07/21/platform-engineering-for-the-agentic-enterprise-managing-applications-resources-and-ai-agents/) described how OpenChoreo, now called [OpenRiti](https://openriti.dev/blog/openchoreo-is-now-openriti/), enables developers and agents to access the same platform services through different interfaces, including MCP (*Model Context Protocol*).
+
+Once agents can use the platform's services, we could extend the dependency update procedure so that, when it detects an incompatibility, it prepares a working environment and delegates the task of resolving it to an agent.
+
+This is an evolution of the *golden paths* we commonly define in Platform Engineering. We can extend these paths to cover activities that are difficult to automate, retaining conventional procedures where they already work well.
+
+## The conditions under which we delegate work
+
+Introducing an agent into this procedure presents an additional difficulty. We do not know in advance how long it will take to resolve an incompatibility, what operations it will perform or whether it will find a satisfactory solution.
+
+We should therefore establish which resources it can use, which decisions it can make and under what circumstances it must hand the work back to the team responsible for the application.
+
+We can also help the agent find suitable solutions by preparing the environment in which it will work. In February 2026, OpenAI described in an [article on Harness Engineering](https://openai.com/index/harness-engineering/) how it had approached the development of a new product using Codex. The team organised repository knowledge and automated checks for certain architectural constraints, among other practices.
+
+Returning to the dependency update example, some of these requirements are specific to each application, while others, such as creating isolated environments or managing temporary credentials, could be addressed through additional capabilities provided by the internal platform.
+
+The platform could also ensure that changes proposed by agents are subject to the organisation's established acceptance procedures. An agent should be able to modify code and prepare a pull request without necessarily having permission to alter the checks its changes must pass or the repository's protection policies.
+
+When several agents work on the same application simultaneously, we also need to coordinate the integration of their changes. Existing mechanisms such as [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) can help us check how changes work together before incorporating them.
+
+## From IDP to ADP
+
+Looking at the requirements that have emerged from this example, we can see that some relate to the capabilities agents consume, others to the workflows in which they participate, and others to the conditions under which they perform their work.
+
+This distinction is one of the aspects I find interesting in the proposed *Agentic Development Platform* (ADP) presented in the [Architecting Agentic Development Platforms](https://2026.platformcon.com/sessions/architecting-agentic-development-platforms) session at PlatformCon 2026.
+
+The reference architecture presented at the session is organised into three layers:
 
 - **Tooling layer:** provides engineering capabilities by drawing on the services and tools of the existing IDP.
-- **Path specification layer:** defines paths towards specific outcomes by combining automation with agentic activities.
+- **Path specification layer:** defines conventional, agentic and hybrid execution paths.
 - **Agent infrastructure layer:** provides the infrastructure required to execute and govern agents.
 
 ![Conceptual three-layer architecture: agent infrastructure, execution paths and IDP capabilities, with cross-cutting governance.](/assets/images/posts/idp-to-adp-platform-engineering/architecture.en.svg)
 
 *Original conceptual representation based on the reference architecture presented at PlatformCon 2026.*
 
-One advantage of this architecture is that it allows different agentic development tools to be introduced without integrating each of them separately with every engineering system in the organisation.
+This architecture allows us to consider the different requirements of incorporating agents into engineering workflows together, although not every organisation will need to develop the same capabilities.
 
-In July 2026, an [article published by CNCF](https://www.cncf.io/blog/2026/07/21/platform-engineering-for-the-agentic-enterprise-managing-applications-resources-and-ai-agents/) presented OpenChoreo as an example of this evolution. Its architecture provides access to platform capabilities through different interfaces, including MCP (*Model Context Protocol*).
+If teams struggle to prepare the environments in which their agents work, improving the automation of those environments is probably more useful than introducing a new orchestrator. Where we need to coordinate numerous agent executions across different repositories, however, shared execution and governance mechanisms may be justified.
 
-Although MCP makes these capabilities easier for agents to consume, we still need to decide how their work is organised and under what conditions we can accept their results.
+To assess the usefulness of these capabilities, we should consider how they contribute to the engineering process as a whole. If agents can produce proposed changes more quickly but teams cannot review and integrate them, we are unlikely to improve our delivery capacity.
 
-## The evolution of golden paths
+This perspective is consistent with one of the main conclusions of [DORA's research on AI-assisted software development](https://dora.dev/research/2025/dora-report/), which highlights the importance of the system of work into which AI is introduced.
 
-*Golden paths* are a common Platform Engineering practice. They provide recommended ways of carrying out engineering activities, incorporating the configurations and procedures established by the organisation.
-
-Agents make it possible to extend these paths to activities that are difficult to automate using conventional procedures.
-
-Imagine an organisation that needs to update a vulnerable dependency across several applications.
-
-An automated procedure can identify the affected repositories, update the dependency version and run the relevant tests. For many applications, this may be sufficient.
-
-Some applications, however, may use functionality that has changed in the new version of the library. Resolving these incompatibilities requires analysing the code and considering alternative implementations.
-
-Such incompatibilities are a good use case for development agents. When the procedure detects that the code needs adapting, it can provide the agent with a temporary environment in which to analyse errors and prepare a solution. The proposed change would then undergo the usual continuous integration checks.
-
-This gives us a hybrid path in which the agent's involvement depends on the outcome of the preceding automation.
-
-The procedure should establish how much time and resources the agent can spend resolving an incompatibility. If it cannot do so within those limits, or needs to make a decision beyond its authority, the work would be referred to the team responsible for the application.
-
-## Agent infrastructure and governance
-
-In February 2026, OpenAI published an [article on Harness Engineering](https://openai.com/index/harness-engineering/) describing how a team had prepared the engineering environment of a new product to develop it using Codex.
-
-Its practices included organising repository knowledge and automatically checking certain architectural constraints.
-
-In an organisation with many teams, it is worth considering which aspects of this work can be addressed through shared capabilities. Preparing isolated environments, providing access to tools and managing temporary credentials are good candidates.
-
-I would preserve the separation between making a change and accepting it. In the previous example, the agent needs permission to modify code and prepare a pull request, but it should not be able to alter branch protection policies or mandatory checks without the appropriate authorisation.
-
-If several agents work on an application at the same time, their proposals may pass tests separately and prove incompatible when integrated. We can draw on existing mechanisms such as merge queues, which allow changes to be checked in combination before they are incorporated.
-
-## Evolving existing platforms
-
-ADPs are still an emerging architectural proposal, although many of their capabilities build on established engineering practices and technologies. Before introducing new components, I would examine the difficulties teams encounter when using agents on their current platform.
-
-If preparing a development environment requires following a collection of scattered instructions, improving its automation is probably more useful than introducing a new orchestrator.
-
-On the other hand, if different teams need to manage agent executions across numerous repositories, shared coordination, isolation and resource control mechanisms may be justified.
-
-[DORA's research on AI-assisted software development](https://dora.dev/research/2025/dora-report/) highlights the importance of platform capabilities and the system of work into which AI is introduced. If agents produce proposed changes faster than teams can review and integrate them, we are unlikely to improve our delivery capacity.
-
-In my view, it makes sense to evolve internal platforms as we identify engineering activities worth delegating to agents. ADP architecture offers a reference for doing so while building on the capabilities we already have.
+In my view, the value of ADPs lies in providing an architectural reference for evolving our internal platforms as we identify which engineering activities are worth delegating to agents and what capabilities we need to do so.
 
 ## References
 
@@ -98,5 +86,7 @@ In my view, it makes sense to evolve internal platforms as we identify engineeri
 - OpenAI (2026). [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/).
 - PlatformCon (2026). [Architecting Agentic Development Platforms](https://2026.platformcon.com/sessions/architecting-agentic-development-platforms).
 - CNCF (2026). [Platform engineering for the agentic enterprise](https://www.cncf.io/blog/2026/07/21/platform-engineering-for-the-agentic-enterprise-managing-applications-resources-and-ai-agents/).
-- OpenChoreo. [Architecture](https://openchoreo.dev/docs/overview/architecture/).
+- OpenRiti. [Architecture](https://openriti.dev/docs/overview/architecture/).
+- OpenRiti (2026). [OpenChoreo is Now OpenRiti](https://openriti.dev/blog/openchoreo-is-now-openriti/).
+- GitHub. [Managing a merge queue](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue).
 - DORA (2025). [State of AI-assisted Software Development](https://dora.dev/research/2025/dora-report/).
