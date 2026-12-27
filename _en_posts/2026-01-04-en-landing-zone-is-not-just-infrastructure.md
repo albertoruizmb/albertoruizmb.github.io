@@ -10,6 +10,8 @@ published: true
 excerpt: "In many cloud projects, the landing zone is treated as just a preliminary step."
 ---
 
+Reading time: 1 min
+
 In many cloud projects, the *landing zone* is treated as a preliminary step: something you set up before you start deploying applications. People talk about networks, subnets, firewalls and accounts. And once it is in place, the team “starts working”.
 
 The problem is that when a *landing zone* is understood only as infrastructure, the most important part is being ignored.

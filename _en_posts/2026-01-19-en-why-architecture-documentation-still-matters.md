@@ -10,6 +10,8 @@ published: true
 excerpt: "AI accelerates development, but it also accelerates the loss of context. Without architectural documentation, systems become fragile."
 ---
 
+Reading time: 2 min
+
 As artificial intelligence becomes embedded in more systems, a familiar idea starts to surface: if AI can reason, explain, and even generate code, do we still need to document architecture?
 
 The temptation is understandable. Documentation has never enjoyed a good reputation. It is often seen as a burden—something that gets postponed, becomes outdated, or exists only to satisfy a formal requirement. In an environment where systems evolve quickly and AI promises on-demand answers, it can seem reasonable to think that architecture documentation is less urgent.

@@ -26,6 +26,13 @@ layout: default
     </p>
   {% endif %}
 
+  <p class="post-date">
+    {% if lang == "es" %}Fecha de publicación:{% else %}Published:{% endif %}
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
+      {% if lang == "es" %}{{ page.date | date: "%d/%m/%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}
+    </time>
+  </p>
+
   {{ content }}
 
   {% if page.categories and page.categories.size > 0 %}

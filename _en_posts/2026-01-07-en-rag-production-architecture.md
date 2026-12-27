@@ -10,6 +10,8 @@ published: true
 excerpt: "Today it is trivial to build a RAG demo: a PDF, a vector store and a call to an LLM."
 ---
 
+Reading time: 1 min
+
 Today it is trivial to build a RAG demo: a PDF, a vector store and a call to an LLM. The hard part is not making it work, but making it **keep working when there are users, changes and real costs**. That is where most systems break.
 
 A production RAG system does not fail because of the model. It fails because of everything around it. It fails because of how documents are ingested, how data is versioned, how updates are applied, how answers are evaluated, how inference costs are controlled and how the system is observed. When those pieces are not designed, the system starts to degrade without anyone really knowing why.

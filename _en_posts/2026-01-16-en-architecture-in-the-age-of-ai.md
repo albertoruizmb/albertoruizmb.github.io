@@ -10,6 +10,8 @@ published: true
 excerpt: "Artificial intelligence introduces new components and assumptions, but it does not eliminate architecture. It makes it more necessary."
 ---
 
+Reading time: 3 min
+
 The rise of generative artificial intelligence has brought with it a narrative of rupture. We hear about autonomous systems, entirely new architectures, and in some cases even the obsolescence of disciplines that have been central to software engineering for decades.
 
 In that context, it is reasonable to ask whether architecture, as we have traditionally understood it, still makes sense. Whether the principles that have guided the design of complex systems remain valid when we introduce components whose behavior is not fully predictable.

@@ -10,6 +10,8 @@ published: true
 excerpt: "Most organisations have already run some kind of AI pilot."
 ---
 
+Reading time: 1 min
+
 Most organisations have already run some kind of AI pilot. Chatbots, search tools, document analysis, text generation. Many of them work. For a few weeks.
 
 Then the problems start.

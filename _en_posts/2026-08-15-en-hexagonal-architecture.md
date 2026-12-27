@@ -10,7 +10,7 @@ excerpt: "Ports, adapters and dependency direction as criteria for protecting bu
 published: true
 ---
 
-Reading time: 4 min
+Reading time: 5 min
 
 An important decision when designing an application is how far its logic should depend on the technologies used to access it, store information or communicate with other systems.
 

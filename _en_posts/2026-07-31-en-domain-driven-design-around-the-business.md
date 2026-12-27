@@ -10,7 +10,7 @@ excerpt: "Business knowledge, model boundaries and architectural criteria for ad
 published: true
 ---
 
-Reading time: 6 min
+Reading time: 5 min
 
 One of the difficulties we encounter when designing enterprise systems is translating an organisation's knowledge of its own business into software.
 

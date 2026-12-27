@@ -12,7 +12,7 @@ image_alt: "Plataforma de orquestación de agentes conectada a módulos de segur
 published: true
 ---
 
-Tiempo de lectura: 5 min
+Tiempo de lectura: 6 min
 
 En el [artículo anterior](/es/blog/2026/12/03/not-every-process-needs-an-ai-agent/) reflexionaba sobre las circunstancias en las que puede estar justificada la incorporación de un agente de inteligencia artificial a un proceso empresarial.
 

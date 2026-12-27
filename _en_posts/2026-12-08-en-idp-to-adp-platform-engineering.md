@@ -12,7 +12,7 @@ image_alt: "Engineering platform shared by developers and AI agents, with common
 published: true
 ---
 
-Reading time: 4 min
+Reading time: 5 min
 
 In my article on [Platform Engineering and Internal Developer Platforms](/en/blog/2026/10/04/platform-engineering-internal-developer-platforms/), I looked at how shared capabilities can help engineering teams develop and operate their applications.
 

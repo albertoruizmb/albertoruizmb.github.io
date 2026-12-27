@@ -10,6 +10,8 @@ published: true
 excerpt: 'En casi todas las conversaciones sobre architecture aparece la misma pregunta: "¿Monolito o microservicios?"'
 ---
 
+Tiempo de lectura: 2 min
+
 En casi todas las conversaciones sobre architecture aparece la misma pregunta: “¿Monolito o microservicios?”. La forma en que se plantea ya contiene el error.
 
 Durante la última década, la industria ha convertido una **decisión de diseño** en una **identidad tecnológica**. Los microservicios se han vendido como sinónimo de modernidad, mientras que el monolito se ha presentado como algo obsoleto que hay que eliminar cuanto antes. En ese relato, elegir una u otra opción no parece una decisión técnica, sino una declaración de principios.

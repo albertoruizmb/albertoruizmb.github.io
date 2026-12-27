@@ -10,6 +10,8 @@ published: true
 excerpt: "La mayoría de organizaciones ya ha hecho algún piloto de IA."
 ---
 
+Tiempo de lectura: 1 min
+
 La mayoría de organizaciones ya ha hecho algún piloto de IA. Chatbots, buscadores, análisis de documentos, generación de texto. Muchos funcionan. Durante unas semanas.
 
 Luego empiezan los problemas.

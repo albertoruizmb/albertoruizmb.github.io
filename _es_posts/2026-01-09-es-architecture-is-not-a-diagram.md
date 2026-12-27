@@ -10,6 +10,8 @@ published: true
 excerpt: "Cuando se piensa en arquitectura de software, muchas personas imaginan diagramas."
 ---
 
+Tiempo de lectura: 1 min
+
 Cuando se piensa en arquitectura de software, muchas personas imaginan diagramas: cajas, flechas y colores. Son útiles. Pero no son la arquitectura.
 
 He visto proyectos con diagramas impecables y sistemas que nadie entendía. La razón es simple: los diagramas muestran **qué hay**, pero no **por qué está ahí**. Y cuando aparecen problemas, lo que falta nunca es un dibujo mejor, sino una decisión clara.

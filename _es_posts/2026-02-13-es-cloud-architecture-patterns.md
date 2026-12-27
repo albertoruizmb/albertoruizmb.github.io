@@ -12,6 +12,8 @@ image_alt: "Ilustración de una arquitecta analizando patrones de arquitectura c
 published: true
 ---
 
+Tiempo de lectura: 5 min
+
 Las plataformas cloud modernas ofrecen una enorme cantidad de servicios,
 capacidades y modelos de despliegue. Sin embargo, construir sistemas
 escalables y fiables en la nube no consiste únicamente en elegir los

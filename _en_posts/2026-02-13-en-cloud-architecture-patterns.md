@@ -12,6 +12,8 @@ image_alt: "Illustration of an architect analyzing cloud architecture patterns t
 published: true
 ---
 
+Reading time: 5 min
+
 Modern cloud platforms offer an enormous range of services, capabilities, and deployment models. But building reliable, scalable cloud systems is not only a matter of choosing the right services. It depends above all on **how they are combined into a coherent architecture**.
 
 This is where **cloud architecture patterns** matter: reusable responses to recurring problems in distributed systems. They help structure applications, manage data, tolerate failures, and absorb changes in load. They do not replace design work or guarantee that a solution is correct, but they provide a shared vocabulary and well-tested starting points.

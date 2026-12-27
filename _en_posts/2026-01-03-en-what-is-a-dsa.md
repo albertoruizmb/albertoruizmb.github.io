@@ -10,6 +10,8 @@ published: true
 excerpt: "In many projects people talk about “doing a DSA” as if it were just another formality."
 ---
 
+Reading time: 2 min
+
 In many projects people talk about “doing a DSA” as if it were just another formality. A document to deliver, sign off, and file away. The outcome is usually predictable: a handful of diagrams, some generic text, and very little real value once development starts.
 
 The problem is not the DSA. The problem is **why it is created and how it is used**.

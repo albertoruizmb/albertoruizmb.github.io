@@ -12,7 +12,7 @@ image_alt: "Wooden blocks representing the five SOLID principles of software des
 published: true
 ---
 
-Reading time: 7 min
+Reading time: 6 min
 
 One of the most interesting questions in software design, in my view, is how to enable an application to evolve without making it increasingly difficult to maintain.
 

@@ -10,6 +10,8 @@ published: true
 excerpt: "En muchos proyectos se habla de “hacer un DSA” como si fuera un trámite más."
 ---
 
+Tiempo de lectura: 2 min
+
 En muchos proyectos se habla de “hacer un DSA” como si fuera un trámite más. Un documento que hay que entregar, firmar y archivar. El resultado suele ser predecible: un conjunto de diagramas, algo de texto genérico y muy poca utilidad real una vez empieza el desarrollo.
 
 El problema no es el DSA. El problema es **para qué se crea y cómo se usa**.

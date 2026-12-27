@@ -12,7 +12,7 @@ image_alt: "Ilustración conceptual de una plataforma empresarial de datos e int
 published: true
 ---
 
-Tiempo de lectura: 5 min
+Tiempo de lectura: 6 min
 
 Microsoft Ignite es uno de los eventos que suelo seguir con especial interés por la perspectiva que ofrece sobre la evolución de la tecnología empresarial.
 
