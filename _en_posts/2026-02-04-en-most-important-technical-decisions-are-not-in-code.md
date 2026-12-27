@@ -10,6 +10,8 @@ published: true
 excerpt: "Code materializes decisions, but it is rarely the place where the most important ones are made."
 ---
 
+Reading time: 3 min
+
 When technical decisions are discussed, the conversation usually ends up revolving around code. Which language to use, which framework to choose, how to structure modules or which pattern to apply. These decisions are visible, tangible and relatively easy to debate. Over time, however, it becomes clear that while they matter, they are rarely the ones that truly determine the success or failure of a system.
 
 Most important technical decisions are made before a single line of code is written. In many cases, without touching code at all.

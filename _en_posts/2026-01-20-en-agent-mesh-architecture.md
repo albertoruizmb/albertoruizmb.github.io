@@ -10,6 +10,8 @@ published: true
 excerpt: "When agents collaborate, architecture is no longer optional."
 ---
 
+Reading time: 3 min
+
 For a long time, talking about AI in software products was, in practice, talking about chatbots. One model, one conversation, a few tools around it, and a more or less linear flow. That approach is still valid for many use cases, but it starts to fall short as soon as we try to build something even moderately ambitious.
 
 As soon as there is a need to specialize behaviors, separate responsibilities, or allow different capabilities to cooperate, the notion of a “single agent” is no longer sufficient. Almost without noticing, we cross an important boundary: we are no longer designing an isolated agent, but a system composed of multiple agents interacting with each other. And that is where architecture becomes decisive again.

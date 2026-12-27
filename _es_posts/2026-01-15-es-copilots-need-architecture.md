@@ -10,6 +10,8 @@ published: true
 excerpt: "Muchas organizaciones están desplegando copilots y asistentes de IA. Pocas están diseñando el sistema que los rodea."
 ---
 
+Tiempo de lectura: 1 min
+
 Muchas organizaciones están desplegando copilots y asistentes de IA. Desde herramientas de ofimática hasta asistentes de desarrollo, soporte o análisis, la sensación general es que basta con habilitar una herramienta, asignar licencias y esperar a que la productividad aumente.
 
 A veces lo hace. Durante un tiempo.

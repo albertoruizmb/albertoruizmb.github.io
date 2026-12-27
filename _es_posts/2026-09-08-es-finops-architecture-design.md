@@ -10,7 +10,7 @@ excerpt: "Relacionar el coste de los servicios tecnológicos con las decisiones 
 published: true
 ---
 
-Tiempo de lectura: 3 min
+Tiempo de lectura: 4 min
 
 El coste de una solución cloud depende de decisiones que tomamos mucho antes de que comience a utilizarse en producción.
 

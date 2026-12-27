@@ -10,6 +10,8 @@ published: true
 excerpt: "When people talk about cloud governance, many organisations think of bureaucracy."
 ---
 
+Reading time: 1 min
+
 When people talk about cloud governance, many organisations think of bureaucracy: committees, approvals and heavy processes. For small teams, that usually means one thing: blockage.
 
 And yet, the absence of governance does not create agility. It creates chaos.

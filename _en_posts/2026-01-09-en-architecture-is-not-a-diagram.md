@@ -10,6 +10,8 @@ published: true
 excerpt: "When people think about software architecture, many imagine diagrams."
 ---
 
+Reading time: 1 min
+
 When people think about software architecture, many imagine diagrams: boxes, arrows and colours. They are useful. But they are not the architecture.
 
 I have seen projects with flawless diagrams and systems nobody really understood. The reason is simple: diagrams show **what exists**, but not **why it exists**. And when problems appear, what is missing is never a better drawing, but a clear decision.

@@ -10,6 +10,8 @@ published: true
 excerpt: "La inteligencia artificial introduce nuevos componentes y supuestos, pero no elimina la arquitectura. La hace más necesaria."
 ---
 
+Tiempo de lectura: 3 min
+
 La aparición de la inteligencia artificial generativa ha traído consigo una narrativa de ruptura. Se habla de sistemas autónomos, de nuevas arquitecturas y, en algunos casos, de la obsolescencia de disciplinas que durante décadas han sido centrales en la ingeniería de software.
 
 En ese contexto, es razonable preguntarse si la arquitectura, tal y como la hemos entendido hasta ahora, sigue teniendo sentido. Si los principios que han guiado el diseño de sistemas complejos siguen siendo válidos cuando introducimos componentes cuyo comportamiento no es completamente predecible.

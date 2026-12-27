@@ -10,6 +10,8 @@ published: true
 excerpt: "El código materializa decisiones, pero rara vez es el lugar donde se toman las más importantes."
 ---
 
+Tiempo de lectura: 3 min
+
 Cuando se habla de decisiones técnicas, la conversación suele acabar girando alrededor del código. Qué lenguaje usar, qué framework elegir, cómo estructurar los módulos o qué patrón aplicar. Son decisiones visibles, tangibles y relativamente fáciles de discutir. Sin embargo, con el tiempo, uno empieza a notar que esas decisiones, siendo relevantes, no suelen ser las que determinan de verdad el éxito o el fracaso de un sistema.
 
 La mayoría de las decisiones técnicas importantes se toman antes de escribir una sola línea de código. O, en muchos casos, sin tocarlo en absoluto.

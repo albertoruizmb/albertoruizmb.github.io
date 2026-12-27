@@ -10,6 +10,8 @@ published: true
 excerpt: "Microsoft AI Tour 2026 hints at an interesting shift in the evolution of enterprise AI: from isolated copilots toward agent-based systems integrated into real business processes."
 ---
 
+Reading time: 3 min
+
 Microsoft AI Tour is a global event series where Microsoft presents its vision and progress in enterprise artificial intelligence. In the 2026 edition, beyond demonstrations and use cases, a few interesting signals emerge about how the way we build AI-based systems is evolving.
 
 Over the past two years, much of the conversation around AI has been dominated by models. Which model to use, how many parameters it has, which benchmarks it leads, or which provider offers it. The focus has clearly been on model capability.

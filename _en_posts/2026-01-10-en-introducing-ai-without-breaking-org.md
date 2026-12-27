@@ -10,6 +10,8 @@ published: true
 excerpt: "Most organisations want to “use AI”. Few really understand what that means."
 ---
 
+Reading time: 1 min
+
 Most organisations want to “use AI”. Few really understand what that means. People think about tools, chatbots and automation. But AI is not just another tool. It is a structural change.
 
 AI changes how decisions are made, how data is used, who holds operational power and what risks are taken. Introducing it without a clear framework does not simply add a new capability — it introduces new frictions that, if left unmanaged, fragment the organisation.

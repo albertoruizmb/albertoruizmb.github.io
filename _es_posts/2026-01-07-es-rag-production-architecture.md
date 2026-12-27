@@ -10,6 +10,8 @@ published: true
 excerpt: "Hoy es trivial construir una demo de RAG: un PDF, un vector store y una llamada a un LLM."
 ---
 
+Tiempo de lectura: 1 min
+
 Hoy es trivial construir una demo de RAG: un PDF, un vector store y una llamada a un LLM. Lo difícil no es que funcione, sino que **siga funcionando cuando hay usuarios, cambios y costes reales**. Ahí es donde la mayoría de sistemas se rompen.
 
 Un sistema RAG en producción no falla por el modelo. Falla por todo lo que lo rodea. Falla por cómo se ingieren los documentos, cómo se versionan los datos, cómo se aplican las actualizaciones, cómo se evalúan las respuestas, cómo se controlan los costes de inferencia y cómo se observa lo que está ocurriendo. Cuando esas piezas no están diseñadas, el sistema empieza a degradarse sin que nadie sepa exactamente por qué.

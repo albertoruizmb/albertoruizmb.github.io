@@ -10,7 +10,7 @@ excerpt: "Factory Method, Abstract Factory, Builder y Singleton: decisiones sobr
 published: true
 ---
 
-Tiempo de lectura: 5 min
+Tiempo de lectura: 6 min
 
 Al diseñar una aplicación solemos dedicar bastante atención a las responsabilidades de sus componentes y a las relaciones que establecemos entre ellos. También merece la pena considerar cómo se crean estos componentes, qué información necesitan para inicializarse y quién se encarga de gestionar su ciclo de vida.
 

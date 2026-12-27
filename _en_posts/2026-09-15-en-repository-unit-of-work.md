@@ -10,7 +10,7 @@ excerpt: "Repositories, units of work and Entity Framework Core: establishing pe
 published: true
 ---
 
-Reading time: 4 min
+Reading time: 5 min
 
 In [the article on hexagonal architecture](/en/blog/2026/08/15/hexagonal-architecture/), I discussed the benefits of establishing boundaries between an application and the technologies used to store information or communicate with other systems.
 

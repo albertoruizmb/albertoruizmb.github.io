@@ -12,7 +12,7 @@ image_alt: "Three blocks depicting a workflow, an AI agent and automation mechan
 published: true
 ---
 
-Reading time: 8 min
+Reading time: 7 min
 
 When considering how to automate a business process with artificial intelligence, the conversation often turns to the design of an agent: what tools it needs, which systems it must integrate with and how it will coordinate with other agents. Before getting into those questions, it is worth asking whether we actually need an agent.
 

@@ -10,6 +10,8 @@ published: true
 excerpt: "Cuando los agentes colaboran, la arquitectura deja de ser opcional."
 ---
 
+Tiempo de lectura: 3 min
+
 Durante mucho tiempo, hablar de IA en productos software era, en la práctica, hablar de *chatbots*. Un modelo, una conversación, algunas herramientas alrededor y un flujo más o menos lineal. Ese enfoque sigue siendo válido para muchos casos, pero empieza a quedarse corto en cuanto intentamos construir algo mínimamente ambicioso.
 
 En cuanto aparece la necesidad de especializar comportamientos, separar responsabilidades o permitir que distintas capacidades cooperen entre sí, el concepto de “un agente” deja de ser suficiente. Sin darnos cuenta, cruzamos una frontera importante: ya no estamos diseñando un agente aislado, sino un sistema compuesto por múltiples agentes que interactúan entre sí. Y ahí es donde la arquitectura vuelve a ser determinante.

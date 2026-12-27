@@ -10,6 +10,8 @@ published: true
 excerpt: "Cuando se habla de gobierno cloud, muchas organizaciones piensan en burocracia."
 ---
 
+Tiempo de lectura: 1 min
+
 Cuando se habla de gobierno cloud, muchas organizaciones piensan en burocracia: comités, aprobaciones y procesos pesados. Para equipos pequeños, eso suele significar una cosa: bloqueo.
 
 Sin embargo, la ausencia de gobierno no crea agilidad. Crea caos.

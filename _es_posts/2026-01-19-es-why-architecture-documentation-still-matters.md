@@ -10,6 +10,8 @@ published: true
 excerpt: "La IA acelera el desarrollo, pero también la pérdida de contexto. Sin documentación arquitectónica, los sistemas se vuelven frágiles."
 ---
 
+Tiempo de lectura: 2 min
+
 A medida que la inteligencia artificial se integra en más sistemas, una idea empieza a repetirse con fuerza: si la IA puede razonar, explicar y hasta generar código, ¿sigue siendo necesario documentar la arquitectura?
 
 La tentación es comprensible. La documentación siempre ha tenido mala fama. Se percibe como una carga, algo que se retrasa, se queda obsoleto o se produce únicamente para cumplir con un requisito formal. En un entorno donde los sistemas evolucionan rápido y la IA promete responder preguntas bajo demanda, parece razonable pensar que documentar la arquitectura es menos urgente.

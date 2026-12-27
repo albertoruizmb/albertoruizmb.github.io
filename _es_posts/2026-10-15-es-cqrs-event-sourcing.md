@@ -10,7 +10,7 @@ excerpt: "Modelos de lectura y escritura, persistencia de eventos y criterios ar
 published: true
 ---
 
-Tiempo de lectura: 5 min
+Tiempo de lectura: 6 min
 
 En el [artículo sobre Repository y Unit of Work](/es/blog/2026/09/15/repository-unit-of-work/) analizaba las decisiones relativas a la recuperación de los objetos del dominio y la persistencia de sus modificaciones.
 

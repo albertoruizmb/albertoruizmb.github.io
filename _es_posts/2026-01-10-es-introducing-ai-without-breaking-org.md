@@ -10,6 +10,8 @@ published: true
 excerpt: "La mayoría de organizaciones quiere “usar IA”. Pocas saben realmente qué significa eso."
 ---
 
+Tiempo de lectura: 1 min
+
 La mayoría de organizaciones quiere “usar IA”. Pocas saben realmente qué significa eso. Se piensa en herramientas, en chatbots, en automatización. Pero la IA no es una herramienta más. Es un cambio estructural.
 
 La IA altera cómo se toman decisiones, cómo se trabaja con los datos, quién tiene poder operativo y qué riesgos se asumen. Introducirla sin un marco claro no añade simplemente una nueva capacidad: introduce fricciones nuevas que, si no se gestionan, fragmentan a la organización.

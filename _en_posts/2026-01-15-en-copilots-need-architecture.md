@@ -10,6 +10,8 @@ published: true
 excerpt: "Many organisations are deploying copilots and AI assistants. Few are designing the system around them."
 ---
 
+Reading time: 1 min
+
 Many organisations are deploying copilots and AI assistants. From office productivity tools to development, support or analysis assistants, the prevailing idea is that all you need is to enable a tool, assign licences, and wait for productivity to increase.
 
 Sometimes it does. For a while.

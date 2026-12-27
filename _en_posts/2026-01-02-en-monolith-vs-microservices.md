@@ -10,6 +10,8 @@ published: true
 excerpt: "In almost every architecture conversation the same question comes up: “Monolith or microservices?”"
 ---
 
+Reading time: 2 min
+
 In almost every architecture conversation the same question comes up: “Monolith or microservices?”. The way it is framed already contains the mistake.
 
 Over the last decade, the industry has turned a **design decision** into a **technological identity**. Microservices have been sold as a symbol of modernity, while the monolith has been portrayed as something obsolete that must be eliminated as soon as possible. In that narrative, choosing one or the other feels less like a technical decision and more like a declaration of values.

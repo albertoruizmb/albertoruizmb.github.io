@@ -10,6 +10,8 @@ excerpt: "A place to share experience, ideas and insights on architecture, cloud
 published: true
 ---
 
+Reading time: 1 min
+
 This blog is a place to organise ideas and share real-world experience about **architecture, cloud, artificial intelligence and software engineering**.
 
 This is not academic theory — it is practice, judgement, and real decisions.

@@ -12,7 +12,7 @@ image_alt: "Tres bloques con símbolos de un workflow, un agente de IA y mecanis
 published: true
 ---
 
-Tiempo de lectura: 8 min
+Tiempo de lectura: 7 min
 
 Cuando se plantea automatizar un proceso empresarial con inteligencia artificial, es habitual que la conversación derive hacia el diseño de un agente: qué herramientas necesita, con qué sistemas debe integrarse o cómo se va a coordinar con otros agentes. Antes de entrar en esas cuestiones merece la pena preguntarse si realmente necesitamos un agente.
 

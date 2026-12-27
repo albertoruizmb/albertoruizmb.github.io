@@ -10,6 +10,8 @@ published: true
 excerpt: "En muchos proyectos cloud, la landing zone se trata como un paso previo."
 ---
 
+Tiempo de lectura: 1 min
+
 En muchos proyectos cloud, la *landing zone* se trata como un paso previo: algo que hay que montar antes de empezar a desplegar aplicaciones. Se habla de redes, subredes, firewalls y cuentas. Y una vez creada, el equipo “empieza a trabajar”.
 
 El problema es que, cuando una *landing zone* se entiende solo como infraestructura, se está ignorando precisamente la parte más importante.
