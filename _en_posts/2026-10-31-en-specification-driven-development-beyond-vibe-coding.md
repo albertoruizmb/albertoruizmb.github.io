@@ -7,6 +7,8 @@ categories: [engineering, architecture, ai]
 tags: [sdd, ai-sdlc, software-engineering, ai-agents]
 author: "Alberto Ruiz"
 excerpt: "Criteria for adapting specifications and AI-assisted development controls to the impact, reversibility and uncertainty of changes."
+image: /assets/images/posts/specification-driven-development-beyond-vibe-coding/header.webp
+image_alt: "Transparent technical drawing aligned with a machined part and a caliper."
 published: true
 ---
 

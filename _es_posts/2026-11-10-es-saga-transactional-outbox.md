@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [saga, transactional-outbox, distributed-systems, consistency, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Transacciones locales, compensaciones y publicación fiable de mensajes: garantías y límites de la consistencia entre servicios."
+image: /assets/images/posts/saga-transactional-outbox/header.webp
+image_alt: "Tres estaciones mecánicas conectadas por un circuito de transporte de fichas metálicas, con un depósito lateral."
 published: true
 ---
 

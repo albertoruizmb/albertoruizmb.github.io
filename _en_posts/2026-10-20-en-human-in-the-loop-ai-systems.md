@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [human-in-the-loop, ai-agents, oversight, ai-governance]
 author: "Alberto Ruiz"
 excerpt: "Designing human intervention around decision consequences, uncertainty and process needs."
+image: /assets/images/posts/human-in-the-loop-ai-systems/header.webp
+image_alt: "A hand about to operate the switch of a mechanism with an illuminated indicator."
 published: true
 ---
 

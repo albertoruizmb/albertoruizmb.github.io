@@ -7,6 +7,8 @@ categories: [engineering, ai]
 tags: [ai-sdlc, software-engineering, ai, sdd, devops]
 author: "Alberto Ruiz"
 excerpt: "Incorporar IA al ciclo de desarrollo exige revisar el flujo de trabajo, los controles de calidad y las responsabilidades, no solo acelerar la escritura de código."
+image: /assets/images/posts/ai-sdlc-software-development-lifecycle/header.webp
+image_alt: "Línea de fabricación con etapas de mecanizado e inspección óptica de una pieza metálica."
 published: true
 ---
 

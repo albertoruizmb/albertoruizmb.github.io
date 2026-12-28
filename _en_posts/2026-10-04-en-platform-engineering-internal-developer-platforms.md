@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [platform-engineering, developer-experience, internal-platforms, devops]
 author: "Alberto Ruiz"
 excerpt: "How to provide shared capabilities that reduce teams' operational burden without unnecessarily restricting autonomy."
+image: /assets/images/posts/platform-engineering-internal-developer-platforms/header.webp
+image_alt: "Shared workbench supporting five independent tooling stations."
 published: true
 ---
 

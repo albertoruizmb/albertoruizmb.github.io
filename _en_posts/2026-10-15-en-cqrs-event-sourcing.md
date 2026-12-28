@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [cqrs, event-sourcing, software-architecture, persistence, consistency]
 author: "Alberto Ruiz"
 excerpt: "Read and write models, event persistence and architectural criteria for managing state and its evolution."
+image: /assets/images/posts/cqrs-event-sourcing/header.webp
+image_alt: "Sequence of geometric pieces along a guide leading to an assembled transparent cubic structure."
 published: true
 ---
 

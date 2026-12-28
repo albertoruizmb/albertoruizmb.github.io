@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [enterprise-architecture, ai-agents, governance, capabilities, operating-model]
 author: "Alberto Ruiz"
 excerpt: "Agent adoption raises enterprise-wide decisions about capabilities, responsibilities, standards and governance that extend beyond individual solutions."
+image: /assets/images/posts/enterprise-architecture-agentic-ai/header.webp
+image_alt: "Scale model of independent buildings connected by a shared network of walkways."
 published: true
 ---
 

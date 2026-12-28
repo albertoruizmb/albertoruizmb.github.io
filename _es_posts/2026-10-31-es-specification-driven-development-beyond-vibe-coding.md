@@ -7,6 +7,8 @@ categories: [engineering, architecture, ai]
 tags: [sdd, ai-sdlc, software-engineering, ai-agents]
 author: "Alberto Ruiz"
 excerpt: "Criterios para adaptar las especificaciones y los controles del desarrollo asistido por IA al impacto, la reversibilidad y la incertidumbre de los cambios."
+image: /assets/images/posts/specification-driven-development-beyond-vibe-coding/header.webp
+image_alt: "Plano técnico transparente alineado con una pieza mecanizada y un calibre."
 published: true
 ---
 

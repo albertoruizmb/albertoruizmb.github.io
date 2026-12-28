@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [enterprise-architecture, ai-agents, governance, capabilities, operating-model]
 author: "Alberto Ruiz"
 excerpt: "La adopción de agentes plantea decisiones empresariales sobre capacidades, responsabilidades, estándares y gobierno que van más allá de cada solución individual."
+image: /assets/images/posts/enterprise-architecture-agentic-ai/header.webp
+image_alt: "Maqueta de varios edificios independientes conectados por una infraestructura común de pasarelas."
 published: true
 ---
 
