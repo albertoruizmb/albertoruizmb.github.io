@@ -6,15 +6,11 @@ title: About
 
 ## About
 
-I am a software engineer and solutions architect. I work at the intersection of **technology strategy** and **execution**: turning business needs into architecture, teams and deliverables that actually work.
+Many of the articles on this blog start with something I've read, a conversation or a question that came up at work. Sometimes I start reading about a topic and end up spending quite a bit more time on it than I'd planned.
 
-Typical areas:
+Much of my work has been in software development and architecture, but I've also worked on the business side of technology. Over time, that's changed the way I look at technology and the kinds of questions that interest me.
 
-- Cloud architecture (Azure) and governance  
-- AI applied to products (RAG, agents, search, evaluation)  
-- Software engineering and standardisation (ALM, CI/CD, quality)  
-
-This blog is a place to share **technical judgement** through practical examples.
+Here on 39snippets, I share what I'm learning, things I've picked up along the way and some thoughts on how technology is changing and how we use it.
 
 ---
 
