@@ -7,6 +7,8 @@ categories: [engineering, ai]
 tags: [code-review, generative-ai, software-engineering, testing, quality]
 author: "Alberto Ruiz"
 excerpt: "The ability to generate changes quickly requires closer scrutiny of their intent, scope, behaviour and quality evidence."
+image: /assets/images/posts/code-review-generative-ai/header.webp
+image_alt: "An X-ray view of a metal mechanism reveals a crack in an internal component."
 published: true
 ---
 

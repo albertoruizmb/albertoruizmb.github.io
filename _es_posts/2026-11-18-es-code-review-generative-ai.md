@@ -7,6 +7,8 @@ categories: [engineering, ai]
 tags: [code-review, generative-ai, software-engineering, testing, quality]
 author: "Alberto Ruiz"
 excerpt: "La capacidad de generar cambios rápidamente hace necesario revisar con mayor atención su intención, alcance, comportamiento y evidencias de calidad."
+image: /assets/images/posts/code-review-generative-ai/header.webp
+image_alt: "Una vista radiográfica de un mecanismo metálico revela una grieta en una pieza interior."
 published: true
 ---
 
