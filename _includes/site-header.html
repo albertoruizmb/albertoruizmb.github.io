@@ -18,8 +18,8 @@ Site header (language-aware)
   </h1>
 
   {% if is_es %}
-    <p style="margin:.35rem 0 0 0;">Arquitectura de soluciones, Cloud e Inteligencia Artificial.</p>
+    <p style="margin:.35rem 0 0 0;">{{ site.description | escape }}</p>
   {% else %}
-    <p style="margin:.35rem 0 0 0;">Solutions architecture, Cloud and Artificial Intelligence.</p>
+    <p style="margin:.35rem 0 0 0;">{{ site.description_en | escape }}</p>
   {% endif %}
 </div>

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Sobre mí
+description: "Sobre Alberto Ruiz y su blog de arquitectura, ingeniería de software y estrategia tecnológica."
 ---
 ---
 
@@ -10,7 +11,7 @@ Muchos de los artículos de este blog nacen de algo que he leído, de una conver
 
 Aunque buena parte de mi trabajo se ha centrado en el desarrollo de software y la arquitectura, también he trabajado en áreas más relacionadas con el negocio. Eso ha ido cambiando mi forma de ver la tecnología y las cuestiones que me interesan.
 
-En 39snippets comparto lo que voy aprendiendo, lo que he ido descubriendo con la práctica y también algunas ideas sobre cómo está evolucionando la tecnología y cómo la utilizamos.
+Aquí comparto lo que voy aprendiendo, lo que he ido descubriendo con la práctica y también algunas ideas sobre cómo está evolucionando la tecnología y cómo la utilizamos.
 
 ---
 

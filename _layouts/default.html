@@ -19,23 +19,30 @@ layout: nil
   {% assign is_en = true %} 
 {% endif %}
 
-{% if is_es %}
-<link rel="alternate" hreflang="es" href="{{ page.url | absolute_url }}" />
-<link rel="alternate" hreflang="en" href="{{ page.url | replace: '/es/', '/en/' | absolute_url }}" />
-{% elsif is_en %}
-<link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}" />
-<link rel="alternate" hreflang="es" href="{{ page.url | replace: '/en/', '/es/' | absolute_url }}" />
-{% endif %}
-
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
-<script>
-  mermaid.initialize({ startOnLoad: true });
-</script>
-
 <html lang="{% if is_es %}es{% else %}en{% endif %}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {% if is_es %}
+      {% assign localized_description = site.description %}
+    {% else %}
+      {% assign localized_description = site.description_en %}
+    {% endif %}
+    {% assign meta_description = page.description %}
+    {% if page.collection == "es_posts" or page.collection == "en_posts" %}
+      {% assign meta_description = meta_description | default: page.excerpt %}
+    {% endif %}
+    <meta name="description" content="{{ meta_description | default: localized_description | strip_html | normalize_whitespace | escape_once }}" />
+    {% if url == "/es" or url == "/es/" or url == "/en" or url == "/en/" %}
+      <link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}" />
+      <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
+    {% elsif is_es %}
+      <link rel="alternate" hreflang="es" href="{{ page.url | absolute_url }}" />
+      <link rel="alternate" hreflang="en" href="{{ page.url | replace_first: '/es/', '/en/' | absolute_url }}" />
+    {% else %}
+      <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}" />
+      <link rel="alternate" hreflang="es" href="{{ page.url | replace_first: '/en/', '/es/' | absolute_url }}" />
+    {% endif %}
     <title>
       {{ page.title }}{% if site.title_separator %}{{ site.title_separator }}{%
       endif %}{{ site.title }}
@@ -43,6 +50,10 @@ layout: nil
     <link rel="stylesheet" href="/assets/css/style.css" />
     <link rel="stylesheet" href="/assets/css/custom.css" />
     <link rel="stylesheet" href="/assets/css/dark.css" />
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script>
+      mermaid.initialize({ startOnLoad: true });
+    </script>
     <script>
       (function () {
         const saved = localStorage.getItem("theme");

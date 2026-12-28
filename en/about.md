@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About
+description: "About Alberto Ruiz and his blog on architecture, software engineering and technology strategy."
 ---
 ---
 
@@ -10,7 +11,7 @@ Many of the articles on this blog start with something I've read, a conversation
 
 Much of my work has been in software development and architecture, but I've also worked on the business side of technology. Over time, that's changed the way I look at technology and the kinds of questions that interest me.
 
-Here on 39snippets, I share what I'm learning, things I've picked up along the way and some thoughts on how technology is changing and how we use it.
+Here I share what I'm learning, things I've picked up along the way and some thoughts on how technology is changing and how we use it.
 
 ---
 

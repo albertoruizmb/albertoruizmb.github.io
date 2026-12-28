@@ -11,7 +11,7 @@ title: Inicio
 - [Cloud](/es/cloud)
 - [IA](/es/ai)
 - [Opinión](/es/opinion)
-- [Engineering](/es/engineering)
+- [Ingeniería](/es/engineering)
 - [Sobre mí](/es/about)
   
   o
