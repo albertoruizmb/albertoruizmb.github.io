@@ -7,6 +7,8 @@ categories: [architecture, opinion]
 tags: [solution-architecture, artificial-intelligence, engineering, professional-development]
 author: "Alberto Ruiz"
 excerpt: "AI extends the solution architect's capabilities, but the role's contribution still depends on understanding problems, making informed decisions and assuming technical responsibility."
+image: /assets/images/posts/solution-architect-role-ai-era/header.webp
+image_alt: "Scattered geometric blocks converging into a modular cube, guided by luminous lines."
 published: true
 ---
 

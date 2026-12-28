@@ -7,6 +7,8 @@ categories: [architecture, opinion]
 tags: [solution-architecture, artificial-intelligence, engineering, professional-development]
 author: "Alberto Ruiz"
 excerpt: "La IA amplía las capacidades del arquitecto de soluciones, pero su aportación sigue dependiendo de comprender problemas, tomar decisiones fundamentadas y asumir responsabilidad técnica."
+image: /assets/images/posts/solution-architect-role-ai-era/header.webp
+image_alt: "Bloques geométricos dispersos que convergen en un cubo modular, guiados por líneas luminosas."
 published: true
 ---
 
