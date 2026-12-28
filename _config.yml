@@ -1,5 +1,6 @@
 title: "Alberto Ruiz"
-description: "Arquitectura de soluciones, Cloud e Inteligencia Artificial."
+description: "Arquitectura, ingeniería de software y estrategia tecnológica"
+description_en: "Architecture, software engineering and technology strategy"
 url: "https://albertoruizmb.github.io"
 baseurl: ""
 
@@ -40,7 +41,7 @@ timezone: Europe/Madrid
 
 # SEO / metadata
 title_separator: " — "
-tagline: "Arquitectura, Cloud e Inteligencia Artificial"
+tagline: "Arquitectura, ingeniería de software y estrategia tecnológica"
 
 # Social
 social:

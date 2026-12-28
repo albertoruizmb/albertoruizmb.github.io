@@ -4,7 +4,7 @@ title: IA
 ---
 ---
 
-## Inteligencia Artificial
+## Inteligencia artificial
 
 IA aplicada a producto y arquitectura: RAG, agentes, búsqueda, evaluación y decisiones técnicas reales.
 

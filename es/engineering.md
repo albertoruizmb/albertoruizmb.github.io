@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Engineering
+title: Ingeniería
 ---
 
-## Engineering
+## Ingeniería
 
 Posts sobre **ingeniería práctica**: implementación, tooling, DevOps, cloud hands-on y operación de sistemas.
 
