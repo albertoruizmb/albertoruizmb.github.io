@@ -8,6 +8,8 @@ tags: [dsa, documentacion, arquitectura, decisiones]
 author: "Alberto Ruiz"
 published: true
 excerpt: "En muchos proyectos se habla de “hacer un DSA” como si fuera un trámite más."
+image: /assets/images/posts/what-is-a-dsa/header.webp
+image_alt: "Una ruta de cobre recorre los surcos de un laberinto metálico oscuro."
 ---
 
 Tiempo de lectura: 2 min

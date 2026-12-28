@@ -8,6 +8,8 @@ tags: [dsa, documentation, architecture, decisions]
 author: "Alberto Ruiz"
 published: true
 excerpt: "In many projects people talk about “doing a DSA” as if it were just another formality."
+image: /assets/images/posts/what-is-a-dsa/header.webp
+image_alt: "A copper path winds through the grooves of a dark metal maze."
 ---
 
 Reading time: 2 min
