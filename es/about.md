@@ -6,15 +6,11 @@ title: Sobre mí
 
 ## Sobre mí
 
-Soy ingeniero informático y arquitecto de soluciones. Trabajo en la intersección entre **estrategia tecnológica** y **ejecución**: convertir necesidades de negocio en arquitectura, equipos y entregables que funcionan.
+Muchos de los artículos de este blog nacen de algo que he leído, de una conversación o de alguna pregunta que me he hecho mientras trabajaba. A veces empiezo a leer sobre un tema y termino dedicándole bastante más tiempo del que tenía previsto.
 
-Áreas habituales:
+Aunque buena parte de mi trabajo se ha centrado en el desarrollo de software y la arquitectura, también he trabajado en áreas más relacionadas con el negocio. Eso ha ido cambiando mi forma de ver la tecnología y las cuestiones que me interesan.
 
-- Arquitectura cloud (Azure) y gobierno
-- IA aplicada a producto (RAG, agentes, búsqueda, evaluación)
-- Ingeniería de software y estandarización (ALM, CI/CD, calidad)
-
-Este blog es un espacio para compartir **criterio técnico** con ejemplos prácticos.
+En 39snippets comparto lo que voy aprendiendo, lo que he ido descubriendo con la práctica y también algunas ideas sobre cómo está evolucionando la tecnología y cómo la utilizamos.
 
 ---
 
