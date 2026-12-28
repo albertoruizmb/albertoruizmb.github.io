@@ -12,68 +12,70 @@ image_alt: "Una vista radiográfica de un mecanismo metálico revela una grieta 
 published: true
 ---
 
-Tiempo de lectura: 4 min
+Tiempo de lectura: 6 min
 
-La inteligencia artificial generativa permite producir modificaciones de software con un esfuerzo relativamente pequeño. Un desarrollador puede encargar a un agente la implementación de una funcionalidad, la refactorización de un componente o la corrección de un defecto y obtener en poco tiempo una propuesta de cambio.
+Un agente de inteligencia artificial puede implementar una funcionalidad, refactorizar un componente o corregir un defecto en unos minutos. Revisar la propuesta que obtenemos puede llevar bastante más tiempo, especialmente si el cambio afecta a un sistema que conocemos solo parcialmente.
 
-Esta capacidad altera la relación entre el esfuerzo necesario para escribir código y el necesario para entenderlo. La revisión puede convertirse en una parte cada vez más relevante del trabajo de ingeniería.
+Esta capacidad altera la relación entre el esfuerzo necesario para escribir código y el necesario para entenderlo. Me interesa cómo afecta este cambio a la revisión de código, una actividad en la que comprender las consecuencias de una modificación es tan importante como encontrar errores en su implementación.
 
 ## Revisar la intención del cambio
 
-Una revisión eficaz empieza antes de examinar las líneas modificadas. El revisor necesita entender qué problema se quiere resolver, qué comportamiento se espera y qué restricciones debe respetar la solución.
+Pensemos en una aplicación que recibe pedidos a través de una API. Cuando un cliente no recibe respuesta a una solicitud de creación de un pedido, puede enviarla de nuevo sin saber si la operación anterior llegó a completarse. Supongamos que en esas circunstancias la aplicación genera pedidos duplicados y encargamos a un agente que corrija el defecto.
 
-En el [artículo sobre AI-SDLC](/es/blog/2026/10/26/ai-sdlc-software-development-lifecycle/) explicaba la importancia de mantener la relación entre intención, implementación y evidencias. La revisión constituye uno de los momentos en los que esa relación debe comprobarse.
+El agente introduce una comprobación que consulta si existe un pedido asociado al identificador de la solicitud antes de crear uno nuevo. Añade también una prueba que envía dos veces la misma solicitud y comprueba que solo se ha creado un pedido.
 
-Supongamos que un agente recibe el encargo de corregir un error al procesar una solicitud de pedido repetida. Puede añadir una comprobación que evite duplicar pedidos en una ejecución concreta. Pero si esa comprobación no es atómica respecto a la escritura, dos solicitudes concurrentes pueden seguir produciendo duplicados.
+La propuesta parece razonable hasta que consideramos qué sucedería si ambas peticiones se procesaran simultáneamente. Si la comprobación y la escritura son operaciones separadas y no existe otro mecanismo que garantice la unicidad, las dos peticiones podrían comprobar que el pedido todavía no existe y proceder a crearlo.
 
-La modificación puede parecer correcta en una lectura superficial y superar las pruebas de ejecución secuencial. El revisor debe contrastar la solución con la propiedad que se pretende preservar, no solo con el síntoma descrito inicialmente.
+La prueba que ha preparado el agente puede superar repetidamente la validación sin detectar el problema. Para identificarlo hemos tenido que entender qué propiedad de la aplicación pretendíamos preservar: una misma solicitud no debe generar más de un pedido, incluso cuando se procesa de forma concurrente.
+
+En el [artículo sobre AI-SDLC](/es/blog/2026/10/26/ai-sdlc-software-development-lifecycle/) hablaba de la importancia de mantener la relación entre la intención, la implementación y las evidencias. La revisión de código es uno de los momentos en los que esa relación adquiere una utilidad práctica.
 
 ## El alcance también merece atención
 
-Los agentes pueden realizar cambios en varios componentes para resolver una tarea. Esta capacidad resulta útil cuando la modificación exige coordinación, aunque también facilita introducir cambios que no guardan una relación clara con el objetivo.
+Volvamos a la propuesta del agente. Además de introducir la comprobación, podría haber modificado el repositorio de pedidos, creado una abstracción para gestionar solicitudes repetidas y actualizado alguna dependencia.
 
-Una corrección funcional puede acabar acompañada de una nueva abstracción, una actualización de dependencias y una reorganización de pruebas. Cada una de esas decisiones puede tener consecuencias que exceden el alcance solicitado.
+Antes de revisar cada fichero, me parecería útil entender qué relación guarda cada uno de esos cambios con el problema que queremos resolver. Quizá el sistema ya disponga de un mecanismo para garantizar la unicidad de una operación y la nueva abstracción esté duplicando una responsabilidad que tenía asignada otro componente.
 
-Conviene revisar primero el conjunto de archivos y distinguir qué modificaciones son necesarias. Una propuesta pequeña y coherente facilita comprender el impacto y localizar las causas de una regresión.
+En una aplicación con persistencia relacional, por ejemplo, podríamos valorar una restricción de unicidad sobre la combinación del identificador de la empresa cliente y el de la solicitud, suponiendo que estos sean obligatorios y representen correctamente la identidad de la operación. La [documentación de PostgreSQL 17](https://www.postgresql.org/docs/17/ddl-constraints.html#DDL-CONSTRAINTS-UNIQUE-CONSTRAINTS) describe este tipo de restricciones. Habría que resolver también cómo responde la aplicación ante un conflicto de unicidad, de acuerdo con el comportamiento esperado por el cliente que realiza la petición.
 
-Las [prácticas de revisión de código publicadas por Google](https://google.github.io/eng-practices/review/reviewer/looking-for) proporcionan criterios que siguen siendo pertinentes: diseño, funcionalidad, complejidad, pruebas y documentación. La intervención de un agente no elimina ninguno de ellos.
+La alternativa puede implicar una migración de base de datos. El alcance del cambio sería mayor, pero estaría justificado por la necesidad de preservar la propiedad que hemos identificado. Reducir indiscriminadamente el número de ficheros modificados no siempre mejora una solución. Lo importante es que podamos explicar por qué ha sido necesario modificar cada uno de ellos.
+
+Las [prácticas de revisión de código de Google](https://google.github.io/eng-practices/review/reviewer/looking-for) ya contemplan el diseño, la funcionalidad, la complejidad y las pruebas como aspectos relevantes de una revisión. La posibilidad de generar cambios extensos con poco esfuerzo hace especialmente útil conservar esa perspectiva sobre el conjunto.
 
 ## Qué demuestran realmente las pruebas
 
-Una propuesta de cambio puede incluir pruebas generadas por el mismo agente que ha construido la implementación. Su presencia es positiva, pero no garantiza una validación independiente.
+Una vez que hemos identificado el problema de concurrencia, podemos volver a examinar las pruebas que acompañan a la modificación. En este caso, la ejecución secuencial de dos peticiones sigue siendo un escenario válido, pero necesitamos otro que ejercite la creación concurrente.
 
-Si el agente interpreta incorrectamente una regla de negocio, puede expresar esa misma interpretación en las aserciones. También puede sustituir una prueba que detectaba un defecto por otra que simplemente confirma el nuevo comportamiento.
+Podríamos preparar una prueba de integración que utilice el motor de base de datos de la aplicación, provoque el solapamiento de dos solicitudes con el mismo identificador y compruebe tanto el número de pedidos registrados como las respuestas obtenidas.
 
-Por ello, el revisor necesita comprobar el significado de los casos de prueba y su relación con los requisitos. Las pruebas deben considerar límites, errores, concurrencia o permisos cuando esas propiedades sean relevantes.
+La prueba debería detectar el defecto de la implementación original en las condiciones que pretende verificar. Ejecutar simplemente dos solicitudes en paralelo no garantiza que lleguen a coincidir en el momento relevante, por lo que también tendremos que considerar cómo reproducimos esa situación.
 
-Es importante distinguir entre que un cambio incluya pruebas y que estas se hayan ejecutado correctamente en condiciones representativas. El resultado de una comprobación realizada por el sistema de integración continua aporta una evidencia diferente de la afirmación del agente de que el código debería funcionar.
+Si el agente hubiera interpretado de manera incorrecta el comportamiento esperado, podría haber trasladado la misma interpretación al código y a las aserciones. Esa es una de las razones por las que considero importante revisar las pruebas con relación a los requisitos, sin dar por supuesto que constituyen una validación independiente porque se presentan junto a la implementación.
+
+La ejecución satisfactoria de estas pruebas desde integración continua aporta evidencias reproducibles en un entorno conocido. Podemos utilizar esa información para tomar una decisión sobre el cambio, teniendo presente qué escenarios se han comprobado y cuáles quedan fuera de la validación.
 
 ## Revisar seguridad y mantenibilidad
 
-Los modelos pueden sugerir soluciones que funcionen en escenarios habituales y que introduzcan problemas menos evidentes. Una consulta que no aplica una restricción de acceso, una captura de excepciones demasiado amplia o un registro que incluye datos sensibles pueden pasar inadvertidos en una revisión centrada exclusivamente en la funcionalidad.
+El ejemplo permite observar otra dimensión de la revisión. ¿Qué ocurriría si la consulta introducida por el agente buscara un pedido por el identificador de la solicitud sin considerar qué cliente tiene derecho a acceder a él? En una aplicación que atiende a distintas empresas, una corrección de concurrencia podría introducir un problema de aislamiento de datos si no respeta los mecanismos de autorización existentes.
 
-También merece atención el coste de mantenimiento. El agente puede resolver un problema local creando mecanismos que duplican capacidades existentes o contradicen decisiones arquitectónicas del proyecto.
+Es fácil concentrarse en la propiedad que ha motivado el cambio y dejar de considerar otras que el sistema ya garantizaba. Comprender cómo se inserta la modificación en la arquitectura ayuda a identificar esas relaciones y a evitar que una solución local comprometa el comportamiento de otros componentes.
 
-La pregunta no debería limitarse a si el código funciona, sino incluir cómo encaja en el sistema y qué responsabilidades asume.
-
-Los análisis estáticos, las comprobaciones de dependencias y las pruebas de seguridad ayudan a detectar determinados defectos de manera reproducible. Sus resultados complementan la revisión técnica, pero no permiten concluir que el cambio carezca de riesgos.
+Los análisis estáticos, de dependencias y las pruebas de seguridad pueden ayudarnos a detectar determinados defectos de manera reproducible. Allí donde los resultados dependen del significado de una regla de negocio o de una decisión arquitectónica, sigue siendo necesario interpretarlos en el contexto de la aplicación.
 
 ## IA como apoyo a la revisión
 
-Un modelo puede ayudar a resumir una modificación, localizar posibles inconsistencias o identificar aspectos que merecen una comprobación adicional. Incluso puede proporcionar una segunda perspectiva cuando el agente implementador ha seguido una interpretación demasiado estrecha del problema.
+Un modelo puede ayudarnos a recorrer ese contexto: resumir la modificación, localizar dónde se aplica el control de acceso o sugerir un escenario de concurrencia que no habíamos considerado. Su utilidad depende de las preguntas que le planteemos y de la información y las herramientas que tenga disponibles.
 
-Sin embargo, utilizar otro modelo no equivale automáticamente a realizar una revisión independiente. Ambos pueden compartir supuestos incorrectos o carecer de información relevante.
+Pedir a otro agente que revise la propuesta puede aportar una perspectiva adicional. Sin embargo, si ambos comparten una interpretación errónea del requisito o desconocen una restricción del sistema, el segundo podría aceptar una solución equivocada por las mismas razones que el primero.
 
-Las observaciones de una revisión automatizada deben contrastarse con el código, las especificaciones y las evidencias disponibles. Su utilidad depende de la calidad del análisis, no de la cantidad de comentarios que produzca.
-
-El [informe DORA de 2025](https://dora.dev/research/2025/dora-report/) sitúa la IA en el contexto de las capacidades organizativas existentes. Acelerar la generación de cambios sin mejorar la capacidad de revisarlos puede trasladar la limitación a otra parte del flujo.
+Me parece más interesante evaluar la ayuda que proporciona a partir de las comprobaciones que permite realizar y de los riesgos que ayuda a identificar que a partir de la cantidad de comentarios que genera.
 
 ## La responsabilidad permanece
 
-El origen del código no cambia las consecuencias de incorporarlo a un sistema. Quien acepta una modificación necesita comprender razonablemente su alcance y disponer de evidencias proporcionales a su riesgo.
+No todos los cambios requieren una revisión con la profundidad del ejemplo anterior. Una corrección de documentación tiene consecuencias muy distintas de una modificación de los controles de autorización o de una migración que pueda afectar a datos de producción.
 
-No todas las revisiones requieren el mismo esfuerzo. Un cambio de documentación, una modificación de autorización y una migración de datos presentan consecuencias muy diferentes.
+El [informe DORA de 2025](https://dora.dev/research/2025/dora-report/) señala que los efectos de la IA dependen en buena medida de las capacidades de la organización en la que se incorpora. En un equipo capaz de generar cada vez más propuestas de cambio, merece la pena examinar también cuánto esfuerzo exige comprenderlas, qué comprobaciones pueden automatizarse y dónde resulta necesario dedicar tiempo al análisis técnico.
 
-Creo que la evolución de la revisión de código debería orientarse precisamente hacia esa proporcionalidad: automatizar las comprobaciones reproducibles y dedicar el criterio técnico a las decisiones, los comportamientos y los riesgos que requieren comprensión.
+En nuestro ejemplo, el trabajo del agente nos ha permitido disponer rápidamente de una primera propuesta. La revisión nos ha llevado a precisar el comportamiento que esperábamos, identificar una posible condición de carrera, considerar el alcance de la solución y plantear cómo comprobar que la modificación preserva otras propiedades del sistema.
 
-La IA puede hacer más fácil construir software. Una buena práctica de ingeniería debe conseguir que también sea posible confiar en los cambios que aceptamos.
+Creo que buena parte del valor de la revisión de código en la era de la IA reside ahí: en convertir la facilidad con la que podemos construir alternativas en la capacidad de decidir, con criterio y evidencias, cuáles estamos dispuestos a incorporar.
