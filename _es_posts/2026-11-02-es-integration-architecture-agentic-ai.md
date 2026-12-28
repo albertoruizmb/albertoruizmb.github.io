@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [integration, api, events, mcp, a2a, ai-agents]
 author: "Alberto Ruiz"
 excerpt: "APIs, eventos, procesos y protocolos agénticos resuelven problemas diferentes. Una arquitectura empresarial debe combinar sus capacidades sin confundir sus responsabilidades."
+image: /assets/images/posts/integration-architecture-agentic-ai/header.webp
+image_alt: "Módulos electrónicos con diferentes conectores unidos mediante una interfaz metálica central."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [platform-engineering, developer-experience, internal-platforms, devops]
 author: "Alberto Ruiz"
 excerpt: "Cómo proporcionar capacidades compartidas que reduzcan la carga operativa de los equipos sin limitar innecesariamente su autonomía."
+image: /assets/images/posts/platform-engineering-internal-developer-platforms/header.webp
+image_alt: "Banco de trabajo compartido que alberga cinco estaciones de herramientas independientes."
 published: true
 ---
 

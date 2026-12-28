@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-agents, evaluations, reliability, testing, ai-governance]
 author: "Alberto Ruiz"
 excerpt: "Cómo comprobar los resultados, la fiabilidad y los límites de actuación de un agente en condiciones representativas."
+image: /assets/images/posts/evaluating-agentic-systems-production/header.webp
+image_alt: "Módulo óptico sometido a pruebas de precisión en un banco de laboratorio con sensores e instrumentos de medición."
 published: true
 ---
 

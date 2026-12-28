@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [business-continuity, disaster-recovery, resilience, rto, rpo]
 author: "Alberto Ruiz"
 excerpt: "La recuperación de un sistema requiere decisiones de arquitectura basadas en el impacto sobre el negocio, la pérdida de datos tolerable y la capacidad real de restauración."
+image: /assets/images/posts/business-continuity-disaster-recovery/header.webp
+image_alt: "Dos bancos de cuadros eléctricos, uno sin iluminación y otro operativo, junto a un armario de seguridad."
 published: true
 ---
 

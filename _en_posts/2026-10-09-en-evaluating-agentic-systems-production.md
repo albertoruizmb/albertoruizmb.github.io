@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-agents, evaluations, reliability, testing, ai-governance]
 author: "Alberto Ruiz"
 excerpt: "How to verify an agent's outcomes, reliability and operational boundaries under representative conditions."
+image: /assets/images/posts/evaluating-agentic-systems-production/header.webp
+image_alt: "Optical module undergoing precision tests on a laboratory bench with sensors and measuring instruments."
 published: true
 ---
 

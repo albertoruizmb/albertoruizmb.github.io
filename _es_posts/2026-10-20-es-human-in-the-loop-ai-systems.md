@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [human-in-the-loop, ai-agents, oversight, ai-governance]
 author: "Alberto Ruiz"
 excerpt: "Diseñar la intervención humana atendiendo a las consecuencias de las decisiones, la incertidumbre y las necesidades del proceso."
+image: /assets/images/posts/human-in-the-loop-ai-systems/header.webp
+image_alt: "Una mano se dispone a accionar el interruptor de un mecanismo con un indicador luminoso."
 published: true
 ---
 

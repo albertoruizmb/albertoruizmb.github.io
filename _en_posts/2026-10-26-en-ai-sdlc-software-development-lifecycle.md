@@ -7,6 +7,8 @@ categories: [engineering, ai]
 tags: [ai-sdlc, software-engineering, ai, sdd, devops]
 author: "Alberto Ruiz"
 excerpt: "Integrating AI into software development requires reconsidering workflows, quality controls and responsibilities, not merely accelerating code writing."
+image: /assets/images/posts/ai-sdlc-software-development-lifecycle/header.webp
+image_alt: "Manufacturing line with machining and optical inspection stages for a metal part."
 published: true
 ---
 
