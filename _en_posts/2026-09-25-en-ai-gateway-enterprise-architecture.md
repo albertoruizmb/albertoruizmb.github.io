@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-gateway, llm, governance, ai-architecture]
 author: "Alberto Ruiz"
 excerpt: "Mediating model calls as a mechanism for governance, observability and consumption management."
+image: /assets/images/posts/ai-gateway-enterprise-architecture/header.webp
+image_alt: "Contemporary terminal concourse with several corridors converging on a central entrance."
 published: true
 ---
 

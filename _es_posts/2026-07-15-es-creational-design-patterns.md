@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, creational-patterns, dependency-injection, software-design, software-engineering]
 author: "Alberto Ruiz"
 excerpt: "Factory Method, Abstract Factory, Builder y Singleton: decisiones sobre construcción, configuración y ciclo de vida de los objetos."
+image: /assets/images/posts/creational-design-patterns/header.webp
+image_alt: "Distintos moldes y útiles de fabricación junto a las piezas obtenidas y una lámpara ensamblada."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [data-mesh, data-fabric, data-architecture, data-governance, data-products]
 author: "Alberto Ruiz"
 excerpt: "La distribución de responsabilidades sobre los datos y las capacidades tecnológicas para integrarlos, gobernarlos y facilitar su consumo."
+image: /assets/images/posts/data-mesh-data-fabric/header.webp
+image_alt: "Hilos de tres colores procedentes de carretes independientes se entrelazan en un tejido común sobre un telar."
 published: true
 ---
 

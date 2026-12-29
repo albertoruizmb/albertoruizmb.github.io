@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [legacy-modernization, strangler-fig, migration, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Cómo sustituir capacidades de un sistema existente preservando la continuidad del negocio y reduciendo el riesgo de migración."
+image: /assets/images/posts/incremental-legacy-modernization/header.webp
+image_alt: "Viaducto ferroviario antiguo de ladrillo reforzado por tramos con estructuras de acero mientras circula un tren."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [repository, unit-of-work, persistence, entity-framework-core, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Repositorios, unidades de trabajo y Entity Framework Core: cómo establecer límites de persistencia sin duplicar responsabilidades."
+image: /assets/images/posts/repository-unit-of-work/header.webp
+image_alt: "Bandeja de archivo con compartimentos para objetos individuales y una caja que reúne documentos relacionados."
 published: true
 ---
 

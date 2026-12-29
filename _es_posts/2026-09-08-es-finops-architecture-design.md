@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [finops, cloud-cost, unit-economics, cloud-architecture]
 author: "Alberto Ruiz"
 excerpt: "Relacionar el coste de los servicios tecnológicos con las decisiones arquitectónicas y el valor que proporcionan al negocio."
+image: /assets/images/posts/finops-architecture-design/header.webp
+image_alt: "Balanza de precisión que compara un conjunto de pesas de latón con un componente informático."
 published: true
 ---
 

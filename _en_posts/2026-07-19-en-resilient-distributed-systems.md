@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [resilience, distributed-systems, reliability, idempotency]
 author: "Alberto Ruiz"
 excerpt: "How to manage partial failures and preserve business guarantees while recovering a distributed system."
+image: /assets/images/posts/resilient-distributed-systems/header.webp
+image_alt: "Modular bridge with a span removed for repair while a parallel bridge remains in service."
 published: true
 ---
 

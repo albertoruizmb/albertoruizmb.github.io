@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-agents, identity, authorization, least-privilege]
 author: "Alberto Ruiz"
 excerpt: "Cómo delimitar las operaciones que un agente puede realizar en nombre de un usuario o como componente de un sistema."
+image: /assets/images/posts/agentic-identity-permissions-authority/header.webp
+image_alt: "Varias piezas metálicas de acceso con perfiles diferentes, de las que solo una encaja en el dispositivo."
 published: true
 ---
 

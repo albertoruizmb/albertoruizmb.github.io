@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [tdd, software-testing, software-design, refactoring]
 author: "Alberto Ruiz"
 excerpt: "El papel de las pruebas en el diseño evolutivo del software, sus límites y su aplicación al desarrollo asistido por IA."
+image: /assets/images/posts/test-driven-development-tests-as-design-tool/header.webp
+image_alt: "Plantilla de perfil metálica junto a una pieza de madera sin terminar y otra pulida con la misma forma."
 published: true
 ---
 

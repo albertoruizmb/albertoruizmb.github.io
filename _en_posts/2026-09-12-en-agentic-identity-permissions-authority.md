@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-agents, identity, authorization, least-privilege]
 author: "Alberto Ruiz"
 excerpt: "How to delimit operations an agent may perform on behalf of a user or as a system component."
+image: /assets/images/posts/agentic-identity-permissions-authority/header.webp
+image_alt: "Several metal access tokens with different profiles, only one of which fits the device."
 published: true
 ---
 

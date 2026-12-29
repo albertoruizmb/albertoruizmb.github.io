@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [technical-debt, maintainability, software-design]
 author: "Alberto Ruiz"
 excerpt: "How to assess the cost of technical decisions and prioritise their revision as software evolves."
+image: /assets/images/posts/technical-debt-management/header.webp
+image_alt: "Steel beam with accumulated older repairs beside a new structural reinforcement."
 published: true
 ---
 

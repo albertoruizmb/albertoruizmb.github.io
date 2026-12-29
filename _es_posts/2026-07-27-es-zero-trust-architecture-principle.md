@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [zero-trust, security, identity, access-control]
 author: "Alberto Ruiz"
 excerpt: "Identidad, contexto y autorización como fundamentos para proteger recursos empresariales más allá del perímetro de red."
+image: /assets/images/posts/zero-trust-architecture-principle/header.webp
+image_alt: "Pasillo de un edificio con varias puertas acristaladas, cada una con su propio lector de acceso."
 published: true
 ---
 

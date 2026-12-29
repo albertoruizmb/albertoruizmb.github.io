@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [technical-debt, maintainability, software-design]
 author: "Alberto Ruiz"
 excerpt: "Cómo valorar el coste de las decisiones técnicas y priorizar su revisión conforme evoluciona el software."
+image: /assets/images/posts/technical-debt-management/header.webp
+image_alt: "Viga de acero con reparaciones antiguas acumuladas junto a un refuerzo estructural nuevo."
 published: true
 ---
 

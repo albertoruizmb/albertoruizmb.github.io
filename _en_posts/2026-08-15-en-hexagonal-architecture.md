@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [hexagonal-architecture, ports-and-adapters, software-architecture, dependency-inversion]
 author: "Alberto Ruiz"
 excerpt: "Ports, adapters and dependency direction as criteria for protecting business rules and facilitating software evolution."
+image: /assets/images/posts/hexagonal-architecture/header.webp
+image_alt: "Hexagonal core with six peripheral adapters featuring different connection types."
 published: true
 ---
 

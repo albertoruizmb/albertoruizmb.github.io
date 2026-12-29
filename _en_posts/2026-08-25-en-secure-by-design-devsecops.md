@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [devsecops, secure-by-design, software-supply-chain, security]
 author: "Alberto Ruiz"
 excerpt: "Incorporating security criteria into software design, construction, delivery and operational decisions."
+image: /assets/images/posts/secure-by-design-devsecops/header.webp
+image_alt: "Cross-section of a composite component showing protective layers built into its structure."
 published: true
 ---
 

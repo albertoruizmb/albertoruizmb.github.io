@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [testing, distributed-systems, contract-testing, reliability]
 author: "Alberto Ruiz"
 excerpt: "Cómo distribuir el esfuerzo de validación entre componentes, contratos, integraciones y procesos de negocio."
+image: /assets/images/posts/distributed-systems-testing-strategies/header.webp
+image_alt: "Varios módulos de pruebas de laboratorio conectados a un equipo común de medición."
 published: true
 ---
 

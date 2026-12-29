@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-agents, memory, context, state, persistence]
 author: "Alberto Ruiz"
 excerpt: "Responsabilidades diferenciadas para gestionar la información y recuperar las operaciones de un agente."
+image: /assets/images/posts/ai-agent-memory-context-state/header.webp
+image_alt: "Cajón de archivo, bocetos de trabajo y marcador de posición mecánico sobre un escritorio de madera."
 published: true
 ---
 

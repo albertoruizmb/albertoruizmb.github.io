@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [zero-trust, security, identity, access-control]
 author: "Alberto Ruiz"
 excerpt: "Identity, context and authorisation as foundations for protecting enterprise resources beyond the network perimeter."
+image: /assets/images/posts/zero-trust-architecture-principle/header.webp
+image_alt: "Building corridor with multiple glass doors, each with its own access reader."
 published: true
 ---
 

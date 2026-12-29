@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [legacy-modernization, strangler-fig, migration, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "How to replace capabilities of an existing system while preserving business continuity and reducing migration risk."
+image: /assets/images/posts/incremental-legacy-modernization/header.webp
+image_alt: "Old brick railway viaduct reinforced section by section with steel structures while a train passes."
 published: true
 ---
 
