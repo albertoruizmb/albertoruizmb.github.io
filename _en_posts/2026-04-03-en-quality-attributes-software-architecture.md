@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [software-architecture, quality-attributes, architecture-decisions, atam]
 author: "Alberto Ruiz"
 excerpt: "How to translate business needs into measurable quality scenarios and architectural decisions that can be evaluated."
+image: /assets/images/posts/quality-attributes-software-architecture/header.webp
+image_alt: "Building model in a wind tunnel with measuring instruments and visible airflow lines."
 published: true
 ---
 

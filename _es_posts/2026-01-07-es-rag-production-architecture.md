@@ -6,6 +6,8 @@ slug: rag-production-architecture
 categories: [ai]
 tags: [rag, ia, arquitectura, llm, produccion]
 author: "Alberto Ruiz"
+image: /assets/images/posts/rag-production-architecture/header.webp
+image_alt: "Archivador de fichas abierto junto a un plano arquitectónico, fotografías y una lupa."
 published: true
 excerpt: "Hoy es trivial construir una demo de RAG: un PDF, un vector store y una llamada a un LLM."
 ---

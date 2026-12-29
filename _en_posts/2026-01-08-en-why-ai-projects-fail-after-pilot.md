@@ -6,6 +6,8 @@ slug: why-ai-projects-fail-after-pilot
 categories: [ai]
 tags: [ai, production, data, architecture, organisation]
 author: "Alberto Ruiz"
+image: /assets/images/posts/why-ai-projects-fail-after-pilot/header.webp
+image_alt: "Laboratory reactor in the foreground and an industrial processing plant beyond a window."
 published: true
 excerpt: "Most organisations have already run some kind of AI pilot."
 ---

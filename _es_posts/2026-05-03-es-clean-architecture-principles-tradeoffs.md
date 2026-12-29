@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [clean-architecture, software-architecture, dependency-inversion, software-design]
 author: "Alberto Ruiz"
 excerpt: "La dirección de las dependencias, la separación de políticas y detalles y el coste de preservar los límites de una aplicación."
+image: /assets/images/posts/clean-architecture-principles-tradeoffs/header.webp
+image_alt: "Núcleo cilíndrico rodeado de capas concéntricas de distintos materiales, con muestras de cada capa separadas."
 published: true
 ---
 

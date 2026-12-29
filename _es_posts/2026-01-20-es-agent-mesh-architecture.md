@@ -6,6 +6,8 @@ slug: agent-mesh-architecture
 categories: [architecture, ai]
 tags: [ai-agents, arquitectura-de-software, sistemas-distribuidos, criterio-arquitectonico]
 author: "Alberto Ruiz"
+image: /assets/images/posts/agent-mesh-architecture/header.webp
+image_alt: "Pabellones especializados de diferentes formas conectados por una red de pasarelas."
 published: true
 excerpt: "Cuando los agentes colaboran, la arquitectura deja de ser opcional."
 ---

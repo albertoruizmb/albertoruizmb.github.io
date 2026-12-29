@@ -6,6 +6,8 @@ slug: copilots-need-architecture
 categories: [ai]
 tags: [copilot, ia, arquitectura, productividad, organizacion]
 author: "Alberto Ruiz"
+image: /assets/images/posts/copilots-need-architecture/header.webp
+image_alt: "Lámparas e instrumentos ópticos distintos conectados a un mismo carril de alimentación sobre una mesa de trabajo."
 published: true
 excerpt: "Muchas organizaciones están desplegando copilots y asistentes de IA. Pocas están diseñando el sistema que los rodea."
 ---

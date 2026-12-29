@@ -6,6 +6,8 @@ slug: most-important-technical-decisions-are-not-in-code
 categories: [architecture]
 tags: [architecture-de-software, decisiones-tecnicas, criterio-arquitectonico]
 author: "Alberto Ruiz"
+image: /assets/images/posts/most-important-technical-decisions-are-not-in-code/header.webp
+image_alt: "Tres maquetas estructurales y muestras de materiales sobre un plano, con una obra en construcción al fondo."
 published: true
 excerpt: "El código materializa decisiones, pero rara vez es el lugar donde se toman las más importantes."
 ---

@@ -6,6 +6,8 @@ slug: introducing-ai-without-breaking-org
 categories: [opinion]
 tags: [ai, organizacion, transformacion, liderazgo]
 author: "Alberto Ruiz"
+image: /assets/images/posts/introducing-ai-without-breaking-org/header.webp
+image_alt: "Rama joven injertada en el tronco de un árbol adulto, con la unión protegida por cinta."
 published: true
 excerpt: "La mayoría de organizaciones quiere “usar IA”. Pocas saben realmente qué significa eso."
 ---

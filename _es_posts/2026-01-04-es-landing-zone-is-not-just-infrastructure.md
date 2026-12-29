@@ -6,6 +6,8 @@ slug: landing-zone-is-not-just-infrastructure
 categories: [cloud]
 tags: [landing-zone, azure, cloud, gobierno, architecture]
 author: "Alberto Ruiz"
+image: /assets/images/posts/landing-zone-is-not-just-infrastructure/header.webp
+image_alt: "Maqueta de una plataforma con cimientos, canalizaciones, accesos controlados y espacios preparados para construir."
 published: true
 excerpt: "En muchos proyectos cloud, la landing zone se trata como un paso previo."
 ---

@@ -7,6 +7,8 @@ categories: [engineering]
 tags: [refactoring, software-engineering, software-design, testing, maintainability]
 author: "Alberto Ruiz"
 excerpt: "La evolución incremental del diseño, las garantías de comportamiento y el papel de la refactorización en el mantenimiento del software."
+image: /assets/images/posts/refactoring-engineering-practice/header.webp
+image_alt: "Estructura cúbica de madera que conserva su forma exterior mientras sus uniones se simplifican."
 published: true
 ---
 

@@ -6,6 +6,8 @@ slug: copilots-to-agents-ai-architecture
 categories: [ai, opinion]
 tags: [architecture, ai-architecture, ai-agents, ai-platforms]
 author: "Alberto Ruiz"
+image: /assets/images/posts/copilots-to-agents-ai-architecture/header.webp
+image_alt: "Hand operating a lever connected by illuminated lines to several workstations."
 published: true
 excerpt: "Microsoft AI Tour 2026 hints at an interesting shift in the evolution of enterprise AI: from isolated copilots toward agent-based systems integrated into real business processes."
 ---

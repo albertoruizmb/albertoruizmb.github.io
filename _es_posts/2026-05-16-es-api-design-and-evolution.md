@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [api-design, api-governance, contracts, backwards-compatibility, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "La compatibilidad de los contratos, el comportamiento de las operaciones y la gestión del ciclo de vida de las APIs como decisiones de arquitectura."
+image: /assets/images/posts/api-design-and-evolution/header.webp
+image_alt: "Dos acoplamientos mecánicos con el mismo formato exterior y materiales interiores diferentes."
 published: true
 ---
 

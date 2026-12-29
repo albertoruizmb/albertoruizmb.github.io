@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [modular-monolith, microservices, software-design, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "How to design module boundaries, dependencies and data ownership without unnecessarily distributing application execution."
+image: /assets/images/posts/modular-monolith-alternative-microservices/header.webp
+image_alt: "Building cross-section with independent rooms under one roof and a shared utility core."
 published: true
 ---
 

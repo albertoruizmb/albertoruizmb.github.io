@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [api-design, api-governance, contracts, backwards-compatibility, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Contract compatibility, operation semantics and API lifecycle management as architectural decisions."
+image: /assets/images/posts/api-design-and-evolution/header.webp
+image_alt: "Two mechanical couplings with the same external format and different internal materials."
 published: true
 ---
 

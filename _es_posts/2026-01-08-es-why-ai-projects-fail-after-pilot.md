@@ -6,6 +6,8 @@ slug: why-ai-projects-fail-after-pilot
 categories: [ai]
 tags: [ai, produccion, datos, architecture, organizacion]
 author: "Alberto Ruiz"
+image: /assets/images/posts/why-ai-projects-fail-after-pilot/header.webp
+image_alt: "Reactor de laboratorio en primer plano y una planta de procesamiento industrial al otro lado de una ventana."
 published: true
 excerpt: "La mayoría de organizaciones ya ha hecho algún piloto de IA."
 ---

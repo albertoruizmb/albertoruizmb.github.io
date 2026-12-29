@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, structural-patterns, software-design, software-engineering]
 author: "Alberto Ruiz"
 excerpt: "Adapter, Facade, Decorator and Composite as tools for organizing components, managing dependencies and composing new capabilities."
+image: /assets/images/posts/structural-design-patterns/header.webp
+image_alt: "Modular wood and metal furniture with detachable pieces and visible joints."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [cloud-native, resilience, scalability, automation, cloud-architecture]
 author: "Alberto Ruiz"
 excerpt: "Design and operating principles for making effective use of cloud capabilities, regardless of the runtime platform."
+image: /assets/images/posts/cloud-native-beyond-containers/header.webp
+image_alt: "Modular greenhouses in operation while a crane adds a new module."
 published: true
 ---
 

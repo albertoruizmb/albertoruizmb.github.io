@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [clean-architecture, software-architecture, dependency-inversion, software-design]
 author: "Alberto Ruiz"
 excerpt: "Dependency direction, the separation of policies from details, and the cost of preserving application boundaries."
+image: /assets/images/posts/clean-architecture-principles-tradeoffs/header.webp
+image_alt: "Cylindrical core surrounded by concentric layers of different materials, with separate samples of each layer."
 published: true
 ---
 

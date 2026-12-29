@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [software-architecture, quality-attributes, architecture-decisions, atam]
 author: "Alberto Ruiz"
 excerpt: "Cómo traducir las necesidades del negocio en escenarios de calidad medibles y decisiones arquitectónicas que puedan evaluarse."
+image: /assets/images/posts/quality-attributes-software-architecture/header.webp
+image_alt: "Maqueta de un edificio en un túnel de viento con instrumentos de medición y líneas de flujo visibles."
 published: true
 ---
 

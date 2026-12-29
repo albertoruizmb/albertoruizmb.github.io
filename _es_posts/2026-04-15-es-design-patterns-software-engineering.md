@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, software-design, software-engineering, object-oriented-design]
 author: "Alberto Ruiz"
 excerpt: "El valor de los patrones de diseño, su evolución y los criterios para aplicarlos en la ingeniería de software contemporánea."
+image: /assets/images/posts/design-patterns-software-engineering/header.webp
+image_alt: "Distintas uniones de carpintería junto a un banco de madera terminado."
 published: true
 ---
 

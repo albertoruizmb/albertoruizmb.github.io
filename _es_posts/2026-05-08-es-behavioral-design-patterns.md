@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, behavioral-patterns, software-design, software-engineering]
 author: "Alberto Ruiz"
 excerpt: "Strategy, State, Command y Observer como instrumentos para organizar el comportamiento del software y gestionar su evolución."
+image: /assets/images/posts/behavioral-design-patterns/header.webp
+image_alt: "Mecanismo de engranajes y palancas con levas intercambiables de diferentes perfiles."
 published: true
 ---
 

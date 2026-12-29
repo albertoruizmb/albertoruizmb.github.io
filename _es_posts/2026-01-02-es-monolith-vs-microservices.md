@@ -6,6 +6,8 @@ slug: monolith-vs-microservices
 categories: [architecture]
 tags: [monolito, microservicios, architecture, decisiones]
 author: "Alberto Ruiz"
+image: /assets/images/posts/monolith-vs-microservices/header.webp
+image_alt: "Maquetas de un edificio único y de varios pabellones separados, con una balanza entre ambos diseños."
 published: true
 excerpt: 'En casi todas las conversaciones sobre architecture aparece la misma pregunta: "¿Monolito o microservicios?"'
 ---

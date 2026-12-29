@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, behavioral-patterns, software-design, software-engineering]
 author: "Alberto Ruiz"
 excerpt: "Strategy, State, Command and Observer as tools for organizing software behavior and managing its evolution."
+image: /assets/images/posts/behavioral-design-patterns/header.webp
+image_alt: "Gear and lever mechanism with interchangeable cams of different profiles."
 published: true
 ---
 

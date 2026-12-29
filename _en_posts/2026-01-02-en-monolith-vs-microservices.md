@@ -6,6 +6,8 @@ slug: monolith-vs-microservices
 categories: [architecture]
 tags: [monolith, microservices, architecture, decisions]
 author: "Alberto Ruiz"
+image: /assets/images/posts/monolith-vs-microservices/header.webp
+image_alt: "Models of a single building and several separate pavilions, with a balance scale between the two designs."
 published: true
 excerpt: "In almost every architecture conversation the same question comes up: “Monolith or microservices?”"
 ---

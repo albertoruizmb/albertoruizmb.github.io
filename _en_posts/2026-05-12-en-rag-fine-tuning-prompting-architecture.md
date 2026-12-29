@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [rag, fine-tuning, prompt-engineering, llm, ai-architecture]
 author: "Alberto Ruiz"
 excerpt: "Criteria for choosing and combining instructions, information retrieval and model adaptation in enterprise AI applications."
+image: /assets/images/posts/rag-fine-tuning-prompting-architecture/header.webp
+image_alt: "Optical lens surrounded by a sample collection, an instruction diagram and a calibration instrument."
 published: true
 ---
 
