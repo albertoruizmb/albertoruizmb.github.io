@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [multicloud, portability, cloud-governance]
 author: "Alberto Ruiz"
 excerpt: "Criteria for assessing multiple cloud providers and the cost of managing their dependencies."
+image: /assets/images/posts/multicloud-strategy-complexity/header.webp
+image_alt: "Aerial view of independent ports connected by shipping routes of varying lengths."
 published: true
 ---
 

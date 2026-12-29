@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [repository, unit-of-work, persistence, entity-framework-core, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Repositories, units of work and Entity Framework Core: establishing persistence boundaries without duplicating responsibilities."
+image: /assets/images/posts/repository-unit-of-work/header.webp
+image_alt: "Archive tray with compartments for individual objects and a box grouping related documents."
 published: true
 ---
 

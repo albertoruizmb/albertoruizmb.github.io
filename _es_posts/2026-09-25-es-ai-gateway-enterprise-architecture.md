@@ -7,6 +7,8 @@ categories: [architecture, ai]
 tags: [ai-gateway, llm, governance, ai-architecture]
 author: "Alberto Ruiz"
 excerpt: "La intermediación de las llamadas a modelos como mecanismo de gobierno, observabilidad y gestión de consumo."
+image: /assets/images/posts/ai-gateway-enterprise-architecture/header.webp
+image_alt: "Vestíbulo de una terminal contemporánea con varios corredores que confluyen en un acceso central."
 published: true
 ---
 

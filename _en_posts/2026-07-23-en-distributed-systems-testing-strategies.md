@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [testing, distributed-systems, contract-testing, reliability]
 author: "Alberto Ruiz"
 excerpt: "How to distribute validation effort across components, contracts, integrations and business processes."
+image: /assets/images/posts/distributed-systems-testing-strategies/header.webp
+image_alt: "Separate laboratory test modules connected to a shared measurement instrument."
 published: true
 ---
 

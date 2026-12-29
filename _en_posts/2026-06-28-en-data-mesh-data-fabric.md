@@ -7,6 +7,8 @@ categories: [architecture]
 tags: [data-mesh, data-fabric, data-architecture, data-governance, data-products]
 author: "Alberto Ruiz"
 excerpt: "The distribution of data responsibilities and the technological capabilities needed to integrate, govern and make data accessible."
+image: /assets/images/posts/data-mesh-data-fabric/header.webp
+image_alt: "Threads of three colours from separate spools interweave into a shared fabric on a loom."
 published: true
 ---
 

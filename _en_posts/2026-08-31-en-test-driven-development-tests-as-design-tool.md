@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [tdd, software-testing, software-design, refactoring]
 author: "Alberto Ruiz"
 excerpt: "The role of tests in evolutionary software design, their limitations and their application to AI-assisted development."
+image: /assets/images/posts/test-driven-development-tests-as-design-tool/header.webp
+image_alt: "Metal profile template beside an unfinished wooden piece and a polished piece of the same shape."
 published: true
 ---
 

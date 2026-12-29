@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [devsecops, secure-by-design, software-supply-chain, security]
 author: "Alberto Ruiz"
 excerpt: "Incorporar criterios de seguridad a las decisiones de diseño, construcción, entrega y operación del software."
+image: /assets/images/posts/secure-by-design-devsecops/header.webp
+image_alt: "Corte transversal de una pieza compuesta que muestra capas protectoras integradas en su estructura."
 published: true
 ---
 

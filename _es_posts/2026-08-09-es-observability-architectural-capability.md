@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [observability, opentelemetry, sre, distributed-systems]
 author: "Alberto Ruiz"
 excerpt: "Diseñar la información necesaria para comprender el comportamiento de los sistemas en producción."
+image: /assets/images/posts/observability-architectural-capability/header.webp
+image_alt: "Circuito transparente de agua con manómetros, termómetro y medidor de flujo distribuidos a lo largo de las tuberías."
 published: true
 ---
 

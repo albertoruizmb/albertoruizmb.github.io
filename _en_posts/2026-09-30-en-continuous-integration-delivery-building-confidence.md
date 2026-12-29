@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [ci-cd, devops, software-delivery, software-engineering]
 author: "Alberto Ruiz"
 excerpt: "Continuous integration and delivery from the perspective of architecture, traceability and change risk management."
+image: /assets/images/posts/continuous-integration-delivery-building-confidence/header.webp
+image_alt: "Train travelling through a network of tracks and switches with a sequence of green signals at dawn."
 published: true
 ---
 

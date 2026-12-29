@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [hexagonal-architecture, ports-and-adapters, software-architecture, dependency-inversion]
 author: "Alberto Ruiz"
 excerpt: "Puertos, adaptadores y dirección de las dependencias como criterios para proteger las reglas de negocio y facilitar la evolución del software."
+image: /assets/images/posts/hexagonal-architecture/header.webp
+image_alt: "Núcleo hexagonal con seis adaptadores periféricos de diferentes tipos de conexión."
 published: true
 ---
 

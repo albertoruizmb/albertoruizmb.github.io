@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [multicloud, portability, cloud-governance]
 author: "Alberto Ruiz"
 excerpt: "Criterios para valorar la utilización de diferentes proveedores cloud y el coste de gestionar sus dependencias."
+image: /assets/images/posts/multicloud-strategy-complexity/header.webp
+image_alt: "Vista aérea de varios puertos independientes conectados por rutas marítimas de distinta longitud."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [ddd, domain-driven-design, software-design, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Business knowledge, model boundaries and architectural criteria for adopting Domain-Driven Design."
+image: /assets/images/posts/domain-driven-design-around-the-business/header.webp
+image_alt: "Scale model of an architecture studio divided into specialized workspaces connected by shared paths."
 published: true
 ---
 

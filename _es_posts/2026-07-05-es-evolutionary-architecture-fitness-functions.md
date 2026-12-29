@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [evolutionary-architecture, fitness-functions, architecture-governance, quality-attributes, continuous-delivery]
 author: "Alberto Ruiz"
 excerpt: "Cómo incorporar mecanismos de evaluación continua para preservar las propiedades relevantes de una arquitectura mientras evoluciona el software."
+image: /assets/images/posts/evolutionary-architecture-fitness-functions/header.webp
+image_alt: "Maqueta de un edificio en ampliación modular con instrumentos de alineación que comprueban su estructura."
 published: true
 ---
 

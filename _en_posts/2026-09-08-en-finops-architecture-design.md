@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [finops, cloud-cost, unit-economics, cloud-architecture]
 author: "Alberto Ruiz"
 excerpt: "Relating technology service costs to architectural decisions and the value they provide to the business."
+image: /assets/images/posts/finops-architecture-design/header.webp
+image_alt: "Precision balance comparing a set of brass weights with a computing component."
 published: true
 ---
 

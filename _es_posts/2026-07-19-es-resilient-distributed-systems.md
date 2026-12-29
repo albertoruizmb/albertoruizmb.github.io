@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [resilience, distributed-systems, reliability, idempotency]
 author: "Alberto Ruiz"
 excerpt: "Cómo gestionar los fallos parciales y preservar las garantías de negocio durante la recuperación de un sistema distribuido."
+image: /assets/images/posts/resilient-distributed-systems/header.webp
+image_alt: "Un puente modular con un tramo desmontado para su reparación mientras un puente paralelo sigue en servicio."
 published: true
 ---
 
