@@ -14,7 +14,6 @@ IA aplicada a producto y arquitectura: RAG, agentes, búsqueda, evaluación y de
   | reverse
 %}
 {% for post in posts_es %}
-  {% if forloop.index > 5 %}{% break %}{% endif %}
   <li><a href="{{ post.url }}">{{ post.date | date: "%Y-%m-%d" }} — {{ post.title }}</a></li>
 {% endfor %}
 </ul>
