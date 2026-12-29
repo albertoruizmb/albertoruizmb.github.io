@@ -89,8 +89,10 @@ ordered by date desc.
   </div>
 
   <div style="margin-top:1rem; text-align:center; width:100%; clear:both;">
-    <a href="{{ cat_path }}">{{ label_back_cat }} {{ cat_label }}</a>
-    <span style="opacity:.5; padding:0 .5rem;">·</span>
+    {% if cat and cat != "blog" %}
+      <a href="{{ cat_path }}">{{ label_back_cat }} {{ cat_label }}</a>
+      <span style="opacity:.5; padding:0 .5rem;">·</span>
+    {% endif %}
     <a href="{{ lang_prefix }}/blog">{{ label_back_blog }}</a>
   </div>
 </nav>
