@@ -6,6 +6,8 @@ slug: why-architecture-documentation-still-matters
 categories: [ai]
 tags: [architecture, documentation, ai, systems, software-engineering]
 author: "Alberto Ruiz"
+image: /assets/images/posts/why-architecture-documentation-still-matters/header.webp
+image_alt: "Architectural model, drawings and document archive on a worktable."
 published: true
 excerpt: "AI accelerates development, but it also accelerates the loss of context. Without architectural documentation, systems become fragile."
 ---

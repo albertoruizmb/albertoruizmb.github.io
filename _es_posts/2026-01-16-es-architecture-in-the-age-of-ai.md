@@ -6,6 +6,8 @@ slug: architecture-in-the-age-of-ai
 categories: [ai]
 tags: [arquitectura, ia, sistemas, ingenieria-software]
 author: "Alberto Ruiz"
+image: /assets/images/posts/architecture-in-the-age-of-ai/header.webp
+image_alt: "Ampliación moderna de vidrio sobre una fachada clásica de piedra con arcos."
 published: true
 excerpt: "La inteligencia artificial introduce nuevos componentes y supuestos, pero no elimina la arquitectura. La hace más necesaria."
 ---

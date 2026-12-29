@@ -6,6 +6,8 @@ slug: architecture-is-not-a-diagram
 categories: [opinion]
 tags: [arquitectura, liderazgo, decisiones]
 author: "Alberto Ruiz"
+image: /assets/images/posts/architecture-is-not-a-diagram/header.webp
+image_alt: "Maqueta de un edificio en sección que muestra su estructura, aislamiento, materiales y espacios interiores sobre un plano."
 published: true
 excerpt: "Cuando se piensa en arquitectura de software, muchas personas imaginan diagramas."
 ---

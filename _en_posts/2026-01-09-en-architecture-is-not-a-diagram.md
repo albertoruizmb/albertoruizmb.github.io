@@ -6,6 +6,8 @@ slug: architecture-is-not-a-diagram
 categories: [opinion]
 tags: [architecture, leadership, decisions]
 author: "Alberto Ruiz"
+image: /assets/images/posts/architecture-is-not-a-diagram/header.webp
+image_alt: "Cutaway building model showing its structure, insulation, materials and interior spaces on a drawing."
 published: true
 excerpt: "When people think about software architecture, many imagine diagrams."
 ---

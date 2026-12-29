@@ -7,6 +7,8 @@ categories: [engineering, architecture]
 tags: [design-patterns, software-design, software-engineering, object-oriented-design]
 author: "Alberto Ruiz"
 excerpt: "The value of design patterns, their evolution, and the criteria for applying them in contemporary software engineering."
+image: /assets/images/posts/design-patterns-software-engineering/header.webp
+image_alt: "Different carpentry joints alongside a finished wooden bench."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [engineering]
 tags: [refactoring, software-engineering, software-design, testing, maintainability]
 author: "Alberto Ruiz"
 excerpt: "Incremental design evolution, behavioural guarantees and the role of refactoring in software maintenance."
+image: /assets/images/posts/refactoring-engineering-practice/header.webp
+image_alt: "Wooden cubic structure retaining its outer shape as its joints are simplified."
 published: true
 ---
 

@@ -7,6 +7,8 @@ categories: [blog]
 tags: [arquitectura, cloud, ia]
 author: "Alberto Ruiz"
 excerpt: "Un espacio para compartir experiencia, ideas y criterio sobre arquitectura, cloud, inteligencia artificial e ingeniería de software."
+image: /assets/images/posts/welcome/header.webp
+image_alt: "Cuaderno abierto en blanco sobre una mesa con portátil, café y maquetas arquitectónicas al amanecer."
 published: true
 ---
 

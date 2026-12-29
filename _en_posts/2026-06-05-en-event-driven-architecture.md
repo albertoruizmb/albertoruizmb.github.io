@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [event-driven-architecture, messaging, integration, distributed-systems, consistency]
 author: "Alberto Ruiz"
 excerpt: "The meaning of events, the limits of decoupling and the guarantees needed to integrate systems through asynchronous communication."
+image: /assets/images/posts/event-driven-architecture/header.webp
+image_alt: "A stone falls into water, creating ripples that reach several independent floating objects."
 published: true
 ---
 

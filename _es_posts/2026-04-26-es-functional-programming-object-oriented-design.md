@@ -7,6 +7,8 @@ categories: [engineering]
 tags: [functional-programming, object-oriented-design, csharp, software-design, immutability]
 author: "Alberto Ruiz"
 excerpt: "Cómo combinar la composición de funciones, la inmutabilidad y la encapsulación del estado en el diseño de aplicaciones empresariales."
+image: /assets/images/posts/functional-programming-object-oriented-design/header.webp
+image_alt: "Piezas de madera que adoptan distintas formas al pasar por moldes, junto a un dispositivo mecánico de estado regulable."
 published: true
 ---
 

@@ -6,6 +6,8 @@ slug: agent-mesh-architecture
 categories: [architecture, ai]
 tags: [ai-agents, software-architecture, distributed-systems, architectural-judgement]
 author: "Alberto Ruiz"
+image: /assets/images/posts/agent-mesh-architecture/header.webp
+image_alt: "Specialized pavilions of different shapes connected by a network of walkways."
 published: true
 excerpt: "When agents collaborate, architecture is no longer optional."
 ---

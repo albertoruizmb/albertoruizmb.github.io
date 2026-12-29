@@ -6,6 +6,8 @@ slug: copilots-need-architecture
 categories: [ai]
 tags: [copilot, ai, architecture, productivity, organization]
 author: "Alberto Ruiz"
+image: /assets/images/posts/copilots-need-architecture/header.webp
+image_alt: "Different lamps and optical instruments connected to a shared power rail on a worktable."
 published: true
 excerpt: "Many organisations are deploying copilots and AI assistants. Few are designing the system around them."
 ---

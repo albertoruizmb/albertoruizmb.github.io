@@ -6,6 +6,8 @@ slug: rag-production-architecture
 categories: [ai]
 tags: [rag, ai, architecture, llm, production]
 author: "Alberto Ruiz"
+image: /assets/images/posts/rag-production-architecture/header.webp
+image_alt: "Open card catalog beside an architectural drawing, photographs and a magnifying glass."
 published: true
 excerpt: "Today it is trivial to build a RAG demo: a PDF, a vector store and a call to an LLM."
 ---

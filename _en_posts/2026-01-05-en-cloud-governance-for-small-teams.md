@@ -6,6 +6,8 @@ slug: cloud-governance-for-small-teams
 categories: [cloud]
 tags: [governance, azure, cloud, costs, architecture]
 author: "Alberto Ruiz"
+image: /assets/images/posts/cloud-governance-for-small-teams/header.webp
+image_alt: "Organized workshop with a cloud-shaped shelf, tools and safety boundaries marked on the floor."
 published: true
 excerpt: "When people talk about cloud governance, many organisations think of bureaucracy."
 ---

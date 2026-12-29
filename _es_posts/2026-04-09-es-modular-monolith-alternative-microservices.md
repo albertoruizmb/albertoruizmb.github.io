@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [modular-monolith, microservices, software-design, software-architecture]
 author: "Alberto Ruiz"
 excerpt: "Cómo diseñar los límites, las dependencias y la propiedad de los datos de una aplicación modular sin distribuir innecesariamente su ejecución."
+image: /assets/images/posts/modular-monolith-alternative-microservices/header.webp
+image_alt: "Sección de un edificio con habitaciones independientes bajo una misma cubierta y un núcleo compartido de instalaciones."
 published: true
 ---
 

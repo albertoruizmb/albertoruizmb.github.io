@@ -7,6 +7,8 @@ categories: [architecture, engineering]
 tags: [event-driven-architecture, messaging, integration, distributed-systems, consistency]
 author: "Alberto Ruiz"
 excerpt: "El significado de los eventos, los límites del desacoplamiento y las garantías necesarias para integrar sistemas mediante comunicación asíncrona."
+image: /assets/images/posts/event-driven-architecture/header.webp
+image_alt: "Una piedra cae en el agua y genera ondas que alcanzan varios objetos flotantes independientes."
 published: true
 ---
 

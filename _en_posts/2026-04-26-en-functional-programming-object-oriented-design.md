@@ -7,6 +7,8 @@ categories: [engineering]
 tags: [functional-programming, object-oriented-design, csharp, software-design, immutability]
 author: "Alberto Ruiz"
 excerpt: "How to combine function composition, immutability and state encapsulation in enterprise application design."
+image: /assets/images/posts/functional-programming-object-oriented-design/header.webp
+image_alt: "Wooden pieces taking different shapes as they pass through molds, beside a mechanical device with adjustable state."
 published: true
 ---
 

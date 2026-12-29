@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [cloud-native, resilience, scalability, automation, cloud-architecture]
 author: "Alberto Ruiz"
 excerpt: "Los principios de diseño y operación que permiten aprovechar las capacidades de la nube, con independencia de la plataforma de ejecución."
+image: /assets/images/posts/cloud-native-beyond-containers/header.webp
+image_alt: "Invernaderos modulares en funcionamiento mientras una grúa añade un módulo nuevo."
 published: true
 ---
 

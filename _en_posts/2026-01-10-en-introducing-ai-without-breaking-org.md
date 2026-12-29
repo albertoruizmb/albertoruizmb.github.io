@@ -6,6 +6,8 @@ slug: introducing-ai-without-breaking-org
 categories: [opinion]
 tags: [ai, organisation, transformation, leadership]
 author: "Alberto Ruiz"
+image: /assets/images/posts/introducing-ai-without-breaking-org/header.webp
+image_alt: "Young branch grafted onto a mature tree trunk, with the graft protected by tape."
 published: true
 excerpt: "Most organisations want to “use AI”. Few really understand what that means."
 ---

@@ -7,6 +7,8 @@ categories: [architecture, cloud]
 tags: [kubernetes, paas, serverless, cloud-architecture, platform-selection]
 author: "Alberto Ruiz"
 excerpt: "How to evaluate cloud execution models according to application requirements, operational responsibilities and the cost of maintaining the platform."
+image: /assets/images/posts/kubernetes-paas-serverless-selection/header.webp
+image_alt: "Stairs, an escalator and an elevator in the same building lobby."
 published: true
 ---
 
